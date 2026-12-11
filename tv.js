@@ -22,7 +22,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=22'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=24'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -224,8 +224,19 @@
     const p = $('tvAvisos'), data = await window.mxSmn(true);
     if (!avOn) return;
     const hasta = a => a.expires && !isNaN(new Date(a.expires)) ? ' · hasta ' + new Date(a.expires).toLocaleString('es-AR', { weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }) : '';
+    const fh = t => t ? new Date(t).toLocaleString('es-AR', { weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Argentina/Mendoza' }).replace(',', '') : '';
+    const por = {}, vistos = new Set();
+    data.forEach(a => {
+      const v = window.mxSev(a), k = [a.title, v.n, a.onset, a.expires, String(a.desc).slice(0, 60)].join('|');
+      if (vistos.has(k)) return; vistos.add(k);
+      (zonas(a) || 'Zona en el mapa').split(', ').forEach(z => (por[z] = por[z] || []).push({ a, v }));
+    });
+    const niv = v => ({ Amarillo: 1, Naranja: 2, Rojo: 3 }[v.n]);
+    const prov = Object.keys(por).sort((m, n) => Math.max(...por[n].map(x => niv(x.v))) - Math.max(...por[m].map(x => niv(x.v))) || m.localeCompare(n));
     p.innerHTML = '<b>Avisos oficiales del SMN</b>' + (data.error ? '<p>No pude consultar el SMN. Esto no significa que no haya alertas.</p>' : !data.length ? '<p>La fuente que lee esta app no trae avisos ahora. <b>Puede haber alertas amarillas, naranjas o rojas vigentes.</b></p><p><a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener" style="color:#ffd27a">Ver alertas en smn.gob.ar</a></p>' :
-      data.map(a => { const v = window.mxSev(a); return '<p><span style="color:' + v.c + '">⚠️ <b>' + esc(a.title || a.event) + ' · ' + v.n + '</b></span><br>📍 ' + esc(zonas(a) || 'Zona en el mapa') + '<br><small>' + esc(hasta(a).replace(' · ', '')) + '</small></p>'; }).join(''));
+      prov.map(z => '<div class="av-p"><div class="av-z">📍 ' + esc(z) + '</div>' + por[z].sort((m, n) => niv(n.v) - niv(m.v) || (m.a.expires || 0) - (n.a.expires || 0)).map(({ a, v }) =>
+        '<div class="av-i" style="border-color:' + v.c + '"><b style="color:' + v.c + '">' + esc(a.title || a.event) + ' · ' + v.n + '</b><br><small>' + (a.onset ? 'Desde ' + esc(fh(a.onset)) + ' h<br>' : '') + 'Hasta ' + esc(fh(a.expires)) + ' h</small>' +
+        (a.desc ? '<br><span class="av-d">' + esc(String(a.desc).replace(/^El [áa]rea ser[áa] afectada por /i, '').slice(0, 170)) + (String(a.desc).length > 200 ? '…' : '') + '</span>' : '') + '</div>').join('') + '</div>').join(''));
     window.mxSet('smn', true);
   }
   function avisos() {
@@ -413,7 +424,7 @@
     const strong = (dd.wind_gusts_10m_max[i] || 0) >= 55 ? ' · viento fuerte' : '';
     const nowWind = hoy && nowC && nowC.wind_speed_10m != null ? '<span id="tvWd">' + dirTxt(nowC.wind_direction_10m) + R(nowC.wind_speed_10m) + ' km/h (ráf. ' + R(nowC.wind_gusts_10m) + ')</span>' : wind + (hoy ? ' (ráf. ' + gust + ')' : '') + ' km/h';
     return '<div class="tv-d' + (hoy ? ' hoy' : '') + '" role="button" tabindex="0" data-d="' + i + '"><div class="q">' + esc(lbl) + (hoy && nowC ? ' · ahora <span id="tvNowT">' + R(nowC.temperature_2m) + '°</span>' : '') + '</div>' +
-      '<div class="r"><span class="ic"' + (hoy ? ' id="tvIc"' : '') + '>' + w[0] + '</span><span class="tm">' + R(dd.temperature_2m_max[i]) + '° <small>/ ' + R(dd.temperature_2m_min[i]) + '°</small></span></div>' +
+      '<div class="r"><span class="ic"' + (hoy ? ' id="tvIc"' : '') + '>' + w[0] + '</span><span class="tm"><small>' + R(dd.temperature_2m_min[i]) + '° /</small> ' + R(dd.temperature_2m_max[i]) + '°</span></div>' +
       '<div class="ds"><b' + (hoy ? ' id="tvCond"' : '') + '>' + esc(w[1]) + '</b>' + esc(strong) + '</div>' + (hoy ? '<div class="src" id="tvSrc">según el modelo</div>' : '') +
       '<div class="ds">💧' + (pp == null ? '–' : pp + '%') + (mm >= 1 ? ' ' + R(mm) + 'mm' : '') + ' 💨' + nowWind + '</div>' +
       (hoy ? '<div id="tvRay" class="ds"></div><div id="tvAl"></div>' : '') + '<div class="vh">🕒 Ver por horas</div></div>';
