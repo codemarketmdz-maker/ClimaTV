@@ -431,6 +431,7 @@
     else { S[k] = v; LSs('mx_layers', S); if (k === 'smn') safe('smn', applySmn); else if (k === 'rayos') safe('rayos', () => applyRayos(true)); else safe('grid', () => refreshGrid(false)); }
     setTimeout(syncUI, 60);
   }
+  window.mxSet = setLayer; window.mxSmn = loadSmn;
   const isOn = k => k === 'stn' ? !!($('stn') && $('stn').classList.contains('on')) : (k in S) ? S[k] : (st[k] ? st[k]() : (k === 'esc' ? !!($('esc') && $('esc').classList.contains('on')) : false));
 
   /* ---------- dock ---------- */

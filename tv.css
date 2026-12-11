@@ -54,7 +54,7 @@ body.tv #rdBar{left:auto!important;right:1rem!important;margin:0!important;width
 .tv-ft{pointer-events:auto;flex:none;background:rgba(10,20,36,.9);border:1px solid #24426c;border-radius:.7rem;font-size:.9rem;font-weight:700;padding:.35rem .6rem;line-height:1}
 
 /* ---------- barra de botones (chica, abajo a la izquierda) ---------- */
-.tv-bar{position:absolute;left:.8rem;bottom:.8rem;pointer-events:auto;background:rgba(9,18,31,.92);border:1px solid #24426c;border-radius:1rem;padding:.4rem;display:grid;grid-template-columns:repeat(12,4.7rem);gap:.35rem}
+.tv-bar{position:absolute;left:.8rem;bottom:.8rem;pointer-events:auto;background:rgba(9,18,31,.92);border:1px solid #24426c;border-radius:1rem;padding:.4rem;display:grid;grid-template-columns:repeat(11,4.9rem);gap:.35rem}
 .tv-btn{position:relative;height:5.2rem;background:#10223a;border:.1rem solid #1d3558;border-radius:.7rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.05rem;padding:0}
 .tv-btn .e{font-size:1.9rem;line-height:1.1}
 .tv-btn .l{font-size:.86rem;font-weight:600;white-space:nowrap}
@@ -117,3 +117,5 @@ body.tv .leaflet-container{background:#0a1626}
 #tvAnim button{background:#10243d;color:#fff;border:1px solid #2a4a78;border-radius:.5rem;width:2.4rem;height:2.2rem;cursor:pointer}
 #tvAnim input{width:11rem;accent-color:#35b6ff}
 @media (max-width:1500px){#tvAnim{bottom:8rem;right:1rem}}
+#tvAvisos{position:absolute;right:5rem;top:.6rem;z-index:1001;width:19rem;max-height:60%;overflow:auto;background:rgba(9,18,31,.94);color:#fff;border:1px solid #f0a020;border-radius:.8rem;padding:.6rem;font:.85rem system-ui;pointer-events:auto}
+#tvAvisos[hidden]{display:none}#tvAvisos p{margin:.5rem 0 0}

@@ -22,7 +22,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=19'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=20'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -74,10 +74,9 @@
     ['F5', '💨', 'Viento', () => chip('wind'), chipOn('wind')],
     ['F6', '🌡️', 'Temp.', () => chip('temp'), chipOn('temp')],
     ['F7', '〰️', 'Isobaras', () => isoToggle(), () => isoOn],
-    ['F8', '🔔', 'Alertas', () => chip('act:alerts'), null],
-    ['F9', '📡', 'Radar SMN', () => { if (radarOpen()) { const c = $('rdClose'); if (c) c.click(); } else if (typeof window.openRadar === 'function') window.openRadar(); }, radarOpen],
+    ['F8', '🧭', 'Rumbo', () => chip('dir'), chipOn('dir')],
+    ['F9', '⚠️', 'Alertas SMN', () => avisos(), () => avOn],
     ['F10', '🛰️', 'Radares', () => allRadars(), () => radOn],
-    ['U', '🧭', 'Rumbo', () => chip('dir'), chipOn('dir')],
     ['F', '⛶', 'Pantalla', () => { safe(() => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen(); }); }, () => !!document.fullscreenElement]
   ];
 
@@ -121,6 +120,7 @@
   }
   function relief() {
     const osm = []; map.eachLayer(l => { if (l._url && /openstreetmap\.org/.test(l._url) && l !== baseL) osm.push(l); }); osm.forEach(l => map.removeLayer(l));
+    const dup = []; map.eachLayer(l => { if (l._url && /Boundaries_and_Places|only_labels/.test(l._url) && l !== nameL) dup.push(l); }); dup.forEach(l => map.removeLayer(l));
     if (shadeL) return;
     seaL = seaMake();
     shadeL = L.tileLayer(esri('Elevation/World_Hillshade'), { pane: pane('tvSombra', 250, 'multiply'), opacity: .45, maxNativeZoom: 15, maxZoom: 18 });
@@ -145,7 +145,29 @@
     w.appendChild(p);
     const z = document.querySelector('.mx-zoom'); if (z) z.prepend(btn); else { btn.className = 'suelto'; w.appendChild(btn); }
   }
+  /* infrarrojo sin fondo gris: el suelo despejado queda transparente y solo se ven las nubes */
+  let irHecho = false;
+  function irClaro() {
+    if (irHecho) return; irHecho = true;
+    irL.createTile = function (coords, done) {
+      const c = document.createElement('canvas'), im = new Image(); c.width = c.height = 256;
+      im.crossOrigin = 'anonymous';
+      im.onload = () => {
+        const x = c.getContext('2d'); x.drawImage(im, 0, 0, 256, 256);
+        const d = x.getImageData(0, 0, 256, 256), p = d.data;
+        for (let i = 0; i < p.length; i += 4) {
+          if (Math.max(p[i], p[i + 1], p[i + 2]) - Math.min(p[i], p[i + 1], p[i + 2]) < 20) p[i + 3] *= Math.max(0, Math.min(.75, (p[i] - 135) / 120));
+        }
+        x.putImageData(d, 0, 0); done(null, c);
+      };
+      im.onerror = () => done(new Error('sin imagen'), c);
+      im.src = this.getTileUrl(coords);
+      return c;
+    };
+    irL.redraw();
+  }
   function cloudApply() {
+    safe(irClaro);
     const v = cloudOp / 100;
     safe(() => visL.setOpacity(v)); safe(() => irL.setOpacity(v)); safe(() => geoL && geoL.setOpacity(v));
     const s = $('tvOp'), t = $('tvOpV'); if (s) s.value = cloudOp; if (t) t.textContent = cloudOp + '%';
@@ -183,6 +205,25 @@
     radOn = !radOn; clearInterval(animR); animStop();
     if (radOn) { note('Cargando radares…'); radLoad(); animR = setInterval(() => { if (!animT) radLoad(); }, 300000); }
     else { window.rdTodos(false); anim = null; note(''); const b = $('tvAnim'); if (b) b.hidden = true; }
+  }
+  /* Avisos oficiales del SMN: zonas pintadas en el mapa + lista */
+  let avOn = false, avT = 0;
+  async function avisosLoad() {
+    const p = $('tvAvisos'), data = await window.mxSmn(true);
+    if (!avOn) return;
+    const hasta = a => a.expires && !isNaN(new Date(a.expires)) ? ' · hasta ' + new Date(a.expires).toLocaleString('es-AR', { weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }) : '';
+    p.innerHTML = '<b>Avisos oficiales del SMN</b>' + (data.error ? '<p>No pude consultar el SMN. Esto no significa que no haya alertas.</p>' : !data.length ? '<p>El SMN no informa avisos vigentes.</p>' :
+      data.map(a => '<p>⚠️ <b>' + esc(a.title || a.event) + '</b><br>' + esc(a.area || '') + esc(hasta(a)) + '</p>').join(''));
+    window.mxSet('smn', true);
+  }
+  function avisos() {
+    if (!window.mxSmn) return;
+    avOn = !avOn; clearInterval(avT);
+    let p = $('tvAvisos');
+    if (!p) { p = document.createElement('div'); p.id = 'tvAvisos'; ($('mapWrap') || document.body).appendChild(p); }
+    p.hidden = !avOn;
+    if (avOn) { p.textContent = 'Consultando el SMN…'; avisosLoad(); avT = setInterval(avisosLoad, 360000); }
+    else window.mxSet('smn', false);
   }
   /* contorno de Argentina bien marcado (Natural Earth, incluye Malvinas) */
   function borde() {
@@ -511,7 +552,7 @@
     if (k === 'v' || k === 'V') { if (!modalOpen()) { const b = $('visible'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
     if (k === 'i' || k === 'I') { if (!modalOpen()) { const b = $('clouds'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
     if (/^c$/i.test(k)) { if (!modalOpen()) { e.preventDefault(); const c = $('tvCapasBtn'); if (c) c.click(); } return; }
-    if (/^[uf]$/i.test(k)) { if (!modalOpen()) { e.preventDefault(); run(k.toUpperCase()); } return; }
+    if (/^f$/i.test(k)) { if (!modalOpen()) { e.preventDefault(); run(k.toUpperCase()); } return; }
     if (k === '[' || k === ']') { if (!modalOpen()) { e.preventDefault(); cloudStep(k === '[' ? -10 : 10); } return; }
     if (k === 'g' || k === 'G') { if (!modalOpen()) { e.preventDefault(); geoSet(!geoOn); cloudApply(); setTimeout(syncOn, 120); } return; }
     if (k === 'd' || k === 'D') { if (!modalOpen()) { e.preventDefault(); toggleList(); } return; }
