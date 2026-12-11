@@ -212,7 +212,7 @@
     const p = $('tvAvisos'), data = await window.mxSmn(true);
     if (!avOn) return;
     const hasta = a => a.expires && !isNaN(new Date(a.expires)) ? ' · hasta ' + new Date(a.expires).toLocaleString('es-AR', { weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }) : '';
-    p.innerHTML = '<b>Avisos oficiales del SMN</b>' + (data.error ? '<p>No pude consultar el SMN. Esto no significa que no haya alertas.</p>' : !data.length ? '<p>El SMN no informa avisos vigentes.</p>' :
+    p.innerHTML = '<b>Avisos oficiales del SMN</b>' + (data.error ? '<p>No pude consultar el SMN. Esto no significa que no haya alertas.</p>' : !data.length ? '<p>La fuente que lee esta app no trae avisos ahora. <b>Puede haber alertas amarillas, naranjas o rojas vigentes.</b></p><p><a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener" style="color:#ffd27a">Ver alertas en smn.gob.ar</a></p>' :
       data.map(a => '<p>⚠️ <b>' + esc(a.title || a.event) + '</b><br>' + esc(a.area || '') + esc(hasta(a)) + '</p>').join(''));
     window.mxSet('smn', true);
   }
@@ -506,7 +506,7 @@
         const a = []; rs.forEach(r => (r || []).forEach(x => { if (!seen[x.key]) { seen[x.key] = 1; a.push(x); } }));
         if (my !== token || !$('tvAl')) return;
         const down = /no disponible/i.test(String(window.officialAlertsStatus || ''));
-        $('tvAl').innerHTML = down ? '<div class="ds">⚠️ No pude consultar los avisos del SMN ahora</div>' : a && a.length ? a.slice(0, 2).map(x => '<div class="al' + (x.level >= 3 ? ' l3' : '') + '">⚠️ ' + esc(x.title) + '</div>').join('') : '<div class="ok">✅ Sin avisos del SMN para este departamento</div>';
+        $('tvAl').innerHTML = down ? '<div class="ds">⚠️ No pude consultar los avisos del SMN ahora</div>' : a && a.length ? a.slice(0, 2).map(x => '<div class="al' + (x.level >= 3 ? ' l3' : '') + '">⚠️ ' + esc(x.title) + '</div>').join('') : '<div class="ok">ℹ️ Alertas: consultá smn.gob.ar/alertas</div>';
       } catch (e) { }
     }
     clearTimeout(rayTimer); rayTimer = setTimeout(() => { if (my === token) extras(my); }, 3 * 60e3);
