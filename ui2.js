@@ -346,8 +346,8 @@
       const col = SEV[sevLevel(a)][1], st = { color: col, weight: 2, fillColor: col, fillOpacity: .22 };
       const esc = x => String(x == null ? '' : x).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
       const hasta = a.expires && !isNaN(new Date(a.expires)) ? new Date(a.expires).toLocaleString('es-AR', { weekday: 'short', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Argentina/Mendoza' }) : '';
-      const tip = '<div style="max-width:300px;white-space:normal"><b>⚠️ ' + esc(a.title || a.event) + '</b><br>Aviso oficial del SMN · nivel <b>' + SEV[sevLevel(a)][0] + '</b>' + (a.area ? '<br>Zona: ' + esc(a.area) : '') + (hasta ? '<br>Vigente hasta: ' + esc(hasta) : '') + (a.desc ? '<br><span style="opacity:.85">' + esc(String(a.desc).slice(0, 230)) + (String(a.desc).length > 230 ? '…' : '') + '</span>' : '') + '</div>';
-      const bind = l => { try { l.bindTooltip(tip, { sticky: true, direction: 'top', opacity: .97 }); } catch (e) { } return l; };
+      const tip = '<div style="max-width:300px;white-space:normal"><b>⚠️ ' + esc(a.title || a.event) + '</b><br>Aviso oficial del SMN · nivel <b>' + SEV[sevLevel(a)][0] + '</b>' + (a.area ? '<br>Zona: ' + esc(a.area) : '') + (hasta ? '<br>Vigente hasta: ' + esc(hasta) : '') + (a.desc ? '<br><span style="opacity:.85">' + esc(String(a.desc).slice(0, 150)) + (String(a.desc).length > 150 ? '…' : '') + '</span>' : '') + '</div>';
+      const bind = l => { try { l.bindTooltip(tip, { sticky: true, direction: 'auto', opacity: .97, className: 'mx-aviso' }); } catch (e) { } return l; };
       a.polys.forEach(p => bind(L.polygon(p, st)).addTo(smnG));
       a.circles.forEach(c => bind(L.circle([c.lat, c.lon], Object.assign({ radius: c.km * 1000 }, st))).addTo(smnG));
     });
@@ -431,6 +431,7 @@
     else { S[k] = v; LSs('mx_layers', S); if (k === 'smn') safe('smn', applySmn); else if (k === 'rayos') safe('rayos', () => applyRayos(true)); else safe('grid', () => refreshGrid(false)); }
     setTimeout(syncUI, 60);
   }
+  window.mxSev = a => ({ n: SEV[sevLevel(a)][0], c: SEV[sevLevel(a)][1] });
   window.mxSet = setLayer; window.mxSmn = loadSmn;
   const isOn = k => k === 'stn' ? !!($('stn') && $('stn').classList.contains('on')) : (k in S) ? S[k] : (st[k] ? st[k]() : (k === 'esc' ? !!($('esc') && $('esc').classList.contains('on')) : false));
 

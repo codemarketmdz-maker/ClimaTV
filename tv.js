@@ -22,7 +22,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=20'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=22'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -208,12 +208,24 @@
   }
   /* Avisos oficiales del SMN: zonas pintadas en el mapa + lista */
   let avOn = false, avT = 0;
+  /* nombre aproximado de las provincias que toca un aviso (por polígono) */
+  const PROV = [['Jujuy', -23.3, -65.8], ['Salta', -24.8, -65.4], ['Formosa', -24.9, -59.9], ['Chaco', -26.4, -60.9], ['Misiones', -27, -54.7], ['Corrientes', -28.7, -57.8], ['Tucumán', -26.9, -65.3], ['Catamarca', -27.5, -66.6], ['Santiago del Estero', -27.8, -63.3], ['Santa Fe', -30.9, -60.9], ['La Rioja', -29.7, -66.9], ['Córdoba', -32, -63.8], ['Entre Ríos', -32.1, -59.2], ['San Juan', -30.9, -68.5], ['San Luis', -33.7, -66], ['Mendoza', -34.6, -68.5], ['Buenos Aires', -36.6, -60], ['La Pampa', -37.1, -65.5], ['Neuquén', -38.9, -70], ['Río Negro', -40.5, -67.5], ['Chubut', -43.8, -68.5], ['Santa Cruz', -48.8, -70], ['Tierra del Fuego', -54.1, -67.6]];
+  function zonas(a) {
+    if (a.area && !/^Área indicada/.test(a.area)) return a.area;
+    const dentro = (p, y, x) => { let r = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) { if ((p[i][0] > y) !== (p[j][0] > y) && x < (p[j][1] - p[i][1]) * (y - p[i][0]) / (p[j][0] - p[i][0]) + p[i][1]) r = !r; } return r; };
+    const out = new Set();
+    (a.polys || []).forEach(p => {
+      PROV.forEach(v => { if (dentro(p, v[1], v[2])) out.add(v[0]); });
+      if (!out.size) { const cy = p.reduce((s2, q) => s2 + q[0], 0) / p.length, cx = p.reduce((s2, q) => s2 + q[1], 0) / p.length; out.add(PROV.slice().sort((m, n) => Math.hypot(m[1] - cy, m[2] - cx) - Math.hypot(n[1] - cy, n[2] - cx))[0][0]); }
+    });
+    return [...out].join(', ');
+  }
   async function avisosLoad() {
     const p = $('tvAvisos'), data = await window.mxSmn(true);
     if (!avOn) return;
     const hasta = a => a.expires && !isNaN(new Date(a.expires)) ? ' · hasta ' + new Date(a.expires).toLocaleString('es-AR', { weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }) : '';
     p.innerHTML = '<b>Avisos oficiales del SMN</b>' + (data.error ? '<p>No pude consultar el SMN. Esto no significa que no haya alertas.</p>' : !data.length ? '<p>La fuente que lee esta app no trae avisos ahora. <b>Puede haber alertas amarillas, naranjas o rojas vigentes.</b></p><p><a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener" style="color:#ffd27a">Ver alertas en smn.gob.ar</a></p>' :
-      data.map(a => '<p>⚠️ <b>' + esc(a.title || a.event) + '</b><br>' + esc(a.area || '') + esc(hasta(a)) + '</p>').join(''));
+      data.map(a => { const v = window.mxSev(a); return '<p><span style="color:' + v.c + '">⚠️ <b>' + esc(a.title || a.event) + ' · ' + v.n + '</b></span><br>📍 ' + esc(zonas(a) || 'Zona en el mapa') + '<br><small>' + esc(hasta(a).replace(' · ', '')) + '</small></p>'; }).join(''));
     window.mxSet('smn', true);
   }
   function avisos() {

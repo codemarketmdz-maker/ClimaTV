@@ -119,3 +119,4 @@ body.tv .leaflet-container{background:#0a1626}
 @media (max-width:1500px){#tvAnim{bottom:8rem;right:1rem}}
 #tvAvisos{position:absolute;right:5rem;top:.6rem;z-index:1001;width:19rem;max-height:60%;overflow:auto;background:rgba(9,18,31,.94);color:#fff;border:1px solid #f0a020;border-radius:.8rem;padding:.6rem;font:.85rem system-ui;pointer-events:auto}
 #tvAvisos[hidden]{display:none}#tvAvisos p{margin:.5rem 0 0}
+.leaflet-tooltip.mx-aviso{white-space:normal;width:300px;max-width:min(300px,90vw);font:13px/1.35 system-ui;pointer-events:none}
