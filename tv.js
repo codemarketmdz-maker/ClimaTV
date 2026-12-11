@@ -7,7 +7,7 @@
 
   /* nombre, latitud, longitud, zoom (centros aproximados de cada departamento) */
   const DEPS = [
-    ['Capital', -32.8908, -68.8272, 12], ['Godoy Cruz', -32.9270, -68.8450, 12], ['Guaymallén', -32.8900, -68.7600, 11],
+    ['Mendoza, Capital', -32.8908, -68.8272, 12], ['Godoy Cruz', -32.9270, -68.8450, 12], ['Guaymallén', -32.8900, -68.7600, 11],
     ['Las Heras', -32.8530, -68.8280, 11], ['Lavalle', -32.7170, -68.5830, 10], ['Luján de Cuyo', -33.0330, -68.8830, 11],
     ['Maipú', -32.9830, -68.7830, 11], ['San Martín', -33.0830, -68.4670, 11], ['Junín', -33.1500, -68.4830, 12],
     ['Rivadavia', -33.1900, -68.4670, 11], ['Santa Rosa', -33.2500, -68.1500, 10], ['La Paz', -33.4600, -67.5500, 10],
@@ -441,7 +441,7 @@
     }
   }
   function paint(j, my) {
-    fcEl.innerHTML = [0, 1, 2, 3].map(i => j.daily.time[i] != null ? card(j, i, j.current) : '').join('') + (idx === DEPS.length - 1 ? '<div class="tv-ref">Pronóstico de Mendoza Capital</div>' : '');
+    fcEl.innerHTML = [0, 1, 2, 3].map(i => j.daily.time[i] != null ? card(j, i, j.current) : '').join('') + (idx === DEPS.length - 1 ? '<div class="tv-ref">Pronóstico de Mendoza, Capital</div>' : '');
     lastJ = j; showHours();
     fcTimer = setTimeout(loadForecast, 15 * 60e3);
     extras(my); refreshNow(my, j);
