@@ -22,7 +22,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=17'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=18'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -88,13 +88,60 @@
   const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
   const note = t => { const n = $('tvNote'); if (n) n.textContent = t; };
   function pane(name, z, blend) { let p = map.getPane(name); if (!p) { p = map.createPane(name); p.style.zIndex = z; p.style.pointerEvents = 'none'; if (blend) p.style.mixBlendMode = blend; } return name; }
+  const GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/';
+  const esri = n => ESRI + n + '/MapServer/tile/{z}/{y}/{x}';
+  const BASES = [
+    ['topo', 'Topografía y fondo marino', GIBS + 'BlueMarble_ShadedRelief_Bathymetry/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg', 8],
+    ['rel', 'Relieve', esri('World_Shaded_Relief'), 13],
+    ['fis', 'Físico', esri('World_Physical_Map'), 8],
+    ['ter', 'Terreno y suelo', esri('World_Topo_Map'), 18],
+    ['sat', 'Satélite del suelo', esri('World_Imagery'), 18],
+    ['oce', 'Océanos', esri('Ocean/World_Ocean_Base'), 13],
+    ['curv', 'Curvas de nivel', 'https://a.tile.opentopomap.org/{z}/{x}/{y}.png', 17],
+    ['calle', 'Calles', 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', 19]
+  ];
+  let baseK = LSget('tv_capa') || 'topo', baseL = null, seaL = null, shadeL = null, nameL = null;
+  const flag = { sea: LSget('tv_sea') !== '0', shade: LSget('tv_shade') !== '0', name: LSget('tv_name') !== '0' };
+  function layersApply() {
+    const b = BASES.find(x => x[0] === baseK) || BASES[0];
+    if (baseL) map.removeLayer(baseL);
+    baseL = L.tileLayer(b[2], { pane: pane('tvFondo', 100), maxNativeZoom: b[3], maxZoom: 18, attribution: b[1] + ': NASA, Esri, OpenStreetMap, OpenTopoMap' }).addTo(map);
+    [[seaL, flag.sea], [shadeL, flag.shade], [nameL, flag.name]].forEach(([l, on]) => { if (on) l.addTo(map); else map.removeLayer(l); });
+  }
+  /* temperatura del agua (NASA MUR): se publica con atraso, por eso pide de hace 2 días y, si falla, retrocede */
+  function seaMake() {
+    let back = 2, bad = 0, ok = 0;
+    const url = () => GIBS + 'GHRSST_L4_MUR_Sea_Surface_Temperature/default/' + new Date(Date.now() - back * 864e5).toISOString().slice(0, 10) + '/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png';
+    const l = L.tileLayer(url(), { pane: pane('tvMar', 150), maxNativeZoom: 7, maxZoom: 18, opacity: .8, attribution: 'Temperatura del mar: NASA GHRSST MUR' });
+    l.on('tileload', () => ok++);
+    l.on('tileerror', () => { if (!ok && ++bad > 5 && back < 6) { back++; bad = 0; l.setUrl(url()); } });
+    return l;
+  }
   function relief() {
-    const osm = []; map.eachLayer(l => { if (l._url && /openstreetmap\.org/.test(l._url)) osm.push(l); }); osm.forEach(l => map.removeLayer(l));
-    if (relL) return;
-    const o = { maxNativeZoom: 13, maxZoom: 18, attribution: 'Relieve © Esri' };
-    relL = L.tileLayer(ESRI + 'World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', Object.assign({ zIndex: 1 }, o)).addTo(map);
-    L.tileLayer(ESRI + 'Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}', Object.assign({ pane: pane('tvSombra', 250, 'multiply'), opacity: .65 }, o, { maxNativeZoom: 15 })).addTo(map);
-    L.tileLayer(ESRI + 'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', Object.assign({ pane: pane('tvLbl', 450) }, o)).addTo(map);
+    const osm = []; map.eachLayer(l => { if (l._url && /openstreetmap\.org/.test(l._url) && l !== baseL) osm.push(l); }); osm.forEach(l => map.removeLayer(l));
+    if (shadeL) return;
+    seaL = seaMake();
+    shadeL = L.tileLayer(esri('Elevation/World_Hillshade'), { pane: pane('tvSombra', 250, 'multiply'), opacity: .45, maxNativeZoom: 15, maxZoom: 18 });
+    nameL = L.tileLayer(esri('Reference/World_Boundaries_and_Places'), { pane: pane('tvLbl', 450), maxNativeZoom: 13, maxZoom: 18 });
+    layersApply(); layersCtl();
+  }
+  function layersCtl() {
+    const w = $('mapWrap') || document.body, p = document.createElement('div'), btn = document.createElement('button');
+    p.id = 'tvCapas'; p.hidden = true;
+    btn.type = 'button'; btn.id = 'tvCapasBtn'; btn.textContent = '🗺️'; btn.title = 'Capas del mapa (C)'; btn.setAttribute('aria-label', btn.title);
+    const draw = () => {
+      p.innerHTML = BASES.map(b => '<button type="button" data-b="' + b[0] + '" aria-pressed="' + (b[0] === baseK) + '">' + b[1] + '</button>').join('') + '<hr>' +
+        [['sea', 'Temperatura del agua'], ['shade', 'Sombras de relieve'], ['name', 'Nombres y límites']].map(f => '<button type="button" data-f="' + f[0] + '" aria-pressed="' + flag[f[0]] + '">' + f[1] + '</button>').join('');
+    };
+    p.onclick = e => {
+      const t = e.target.closest('button'); if (!t) return;
+      const { b, f } = t.dataset;
+      if (b) { baseK = b; LSset('tv_capa', b); } else { flag[f] = !flag[f]; LSset('tv_' + f, flag[f] ? '1' : '0'); }
+      layersApply(); draw(); p.querySelector(b ? '[data-b="' + b + '"]' : '[data-f="' + f + '"]').focus();
+    };
+    btn.onclick = () => { p.hidden = !p.hidden; if (!p.hidden) { draw(); p.querySelector('button').focus(); } };
+    w.appendChild(p);
+    const z = document.querySelector('.mx-zoom'); if (z) z.prepend(btn); else { btn.className = 'suelto'; w.appendChild(btn); }
   }
   function cloudApply() {
     const v = cloudOp / 100;
@@ -117,31 +164,69 @@
     note(r || 'No pude traer los radares.'); if (!r) { radOn = false; return; }
     map.fitBounds([[-42, -72], [-29, -58]]);
   }
-  /* Isobaras: presión a nivel del mar (modelo, Open-Meteo), grilla de 3°, una línea cada 2 hPa */
+  /* Isobaras estilo mapa sinóptico: presión de modelo (Open-Meteo) en grilla de 5°, suavizada a 1° */
+  const cub = (a, b, c, d, t) => b + .5 * t * (c - a + t * (2 * a - 5 * b + 4 * c - d + t * (3 * (b - c) + d - a)));
+  const COL = [[985, 12, 80, 150], [1000, 20, 135, 155], [1010, 130, 185, 180], [1016, 190, 185, 165], [1022, 180, 140, 90], [1032, 150, 80, 50]];
+  function color(v) {
+    let i = 1; while (i < COL.length - 1 && v > COL[i][0]) i++;
+    const a = COL[i - 1], b = COL[i], t = Math.max(0, Math.min(1, (v - a[0]) / (b[0] - a[0])));
+    return [1, 2, 3].map(k => a[k] + t * (b[k] - a[k]));
+  }
   async function isoLoad() {
-    const la = [], lo = []; for (let a = -56; a <= -20; a += 3) la.push(a); for (let o = -76; o <= -52; o += 3) lo.push(o);
-    const P = []; la.forEach(a => lo.forEach(o => P.push([a, o])));
+    const S = 5, LA = -65, LO = -120, NY = 13, NX = 21, P = [];
+    for (let i = 0; i < NY; i++) for (let j = 0; j < NX; j++) P.push([LA + i * S, LO + j * S]);
     try {
       const r = await fetch('https://api.open-meteo.com/v1/forecast?current=pressure_msl&latitude=' + P.map(p => p[0]) + '&longitude=' + P.map(p => p[1]));
       if (!r.ok) throw 0;
       const v = (await r.json()).map(x => x.current.pressure_msl);
       if (!isoOn) return;
       isoG.clearLayers();
-      const V = (i, j) => v[i * lo.length + j], rend = L.svg({ pane: pane('tvIso', 420) });
-      for (let h = Math.ceil(Math.min(...v) / 2) * 2; h <= Math.max(...v); h += 2) {
+      const cl = (n, m) => Math.max(0, Math.min(m - 1, n)), at = (i, j) => v[cl(i, NY) * NX + cl(j, NX)];
+      const H = (NY - 1) * S + 1, W = (NX - 1) * S + 1, G = [];
+      for (let y = 0; y < H; y++) {
+        const i = Math.floor(y / S), ty = y / S - i; G.push([]);
+        for (let x = 0; x < W; x++) {
+          const j = Math.floor(x / S), tx = x / S - j, col = [-1, 0, 1, 2].map(d => cub(at(i + d, j - 1), at(i + d, j), at(i + d, j + 1), at(i + d, j + 2), tx));
+          G[y].push(cub(col[0], col[1], col[2], col[3], ty));
+        }
+      }
+      /* color de fondo, fila por fila en proyección Mercator */
+      const my = a => Math.log(Math.tan(Math.PI / 4 + a * Math.PI / 360)), top = my(LA + H - 1), bot = my(LA);
+      const cv = document.createElement('canvas'); cv.width = W; cv.height = 240;
+      const cx = cv.getContext('2d'), img = cx.createImageData(W, 240);
+      for (let r2 = 0; r2 < 240; r2++) {
+        const lat = (2 * Math.atan(Math.exp(top - (top - bot) * r2 / 239)) - Math.PI / 2) * 180 / Math.PI;
+        const y = cl(Math.round(lat - LA), H);
+        for (let x = 0; x < W; x++) img.data.set([...color(G[y][x]), 255], (r2 * W + x) * 4);
+      }
+      cx.putImageData(img, 0, 0);
+      L.imageOverlay(cv.toDataURL(), [[LA, LO], [LA + H - 1, LO + W - 1]], { pane: pane('tvPres', 240), opacity: .45 }).addTo(isoG);
+      const rend = L.svg({ pane: pane('tvIso', 420) }), tag = (ll, cls, html) => L.marker(ll, { interactive: false, icon: L.divIcon({ className: cls, html, iconSize: [40, cls === 'tv-iso' ? 16 : 36] }) }).addTo(isoG);
+      const flat = G.flat();
+      for (let h = Math.ceil(Math.min(...flat) / 2) * 2; h <= Math.max(...flat); h += 2) {
         const seg = [];
-        for (let i = 0; i < la.length - 1; i++) for (let j = 0; j < lo.length - 1; j++) {
-          const c = [[i, j], [i, j + 1], [i + 1, j + 1], [i + 1, j]], x = [];
+        for (let y = 0; y < H - 1; y++) for (let x = 0; x < W - 1; x++) {
+          const c = [[y, x], [y, x + 1], [y + 1, x + 1], [y + 1, x]], cut = [];
           for (let e = 0; e < 4; e++) {
-            const p = c[e], q = c[(e + 1) % 4], m = V(p[0], p[1]), n = V(q[0], q[1]);
-            if ((m < h) !== (n < h)) { const t = (h - m) / (n - m); x.push([la[p[0]] + t * (la[q[0]] - la[p[0]]), lo[p[1]] + t * (lo[q[1]] - lo[p[1]])]); }
+            const p = c[e], q = c[(e + 1) % 4], m = G[p[0]][p[1]], n = G[q[0]][q[1]];
+            if ((m < h) !== (n < h)) { const t = (h - m) / (n - m); cut.push([LA + p[0] + t * (q[0] - p[0]), LO + p[1] + t * (q[1] - p[1])]); }
           }
-          for (let k = 0; k + 1 < x.length; k += 2) seg.push([x[k], x[k + 1]]);
+          for (let k = 0; k + 1 < cut.length; k += 2) seg.push([cut[k], cut[k + 1]]);
         }
         if (!seg.length) continue;
-        L.polyline(seg, { renderer: rend, color: '#10233f', weight: 2, interactive: false }).addTo(isoG);
-        const m = seg[Math.floor(seg.length / 2)][0];
-        L.marker(m, { interactive: false, icon: L.divIcon({ className: 'tv-iso', html: h, iconSize: [38, 18] }) }).addTo(isoG);
+        L.polyline(seg, { renderer: rend, color: '#fff', weight: 1.3, opacity: .9, interactive: false }).addTo(isoG);
+        const placed = [];
+        seg.forEach(s2 => { const m = s2[0]; if (placed.length < 3 && placed.every(q => Math.hypot(q[0] - m[0], q[1] - m[1]) > 25) && Math.abs(m[0] + 35) < 22) { placed.push(m); tag(m, 'tv-iso', h); } });
+      }
+      /* centros: A = alta, B = baja */
+      const R6 = 8;
+      for (let y = 3; y < H - 3; y++) for (let x = 3; x < W - 3; x++) {
+        const c = G[y][x]; let hi = true, lw = true;
+        for (let a = -R6; a <= R6 && (hi || lw); a++) for (let b = -R6; b <= R6; b++) {
+          const n = G[y + a] && G[y + a][x + b]; if (n == null || (!a && !b)) continue;
+          if (n >= c) hi = false; if (n <= c) lw = false;
+        }
+        if (hi || lw) tag([LA + y, LO + x], 'tv-ab', '<b>' + (hi ? 'A' : 'B') + '</b>' + Math.round(c));
       }
       note('Isobaras en hPa (modelo Open-Meteo)');
     } catch (e) { note('No pude traer la presión.'); }
@@ -149,7 +234,7 @@
   function isoToggle() {
     isoOn = !isoOn; clearInterval(isoT);
     if (!isoG) isoG = L.layerGroup();
-    if (isoOn) { isoG.addTo(map); note('Cargando isobaras…'); map.fitBounds([[-55, -74], [-22, -53]]); isoLoad(); isoT = setInterval(isoLoad, 1800000); }
+    if (isoOn) { isoG.addTo(map); note('Cargando isobaras…'); map.fitBounds([[-58, -100], [-15, -35]]); isoLoad(); isoT = setInterval(isoLoad, 1800000); }
     else { map.removeLayer(isoG); note(''); }
   }
 
@@ -383,7 +468,7 @@
   }
   const vis = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
   function move(dir) {
-    const els = [...document.querySelectorAll(listOpen() ? '#tvList button' : '#tvSel, #tvFt, #tvFc .tv-d, #tvBar .tv-btn')].filter(vis);
+    const els = [...document.querySelectorAll(listOpen() ? '#tvList button' : '#tvSel, #tvFt, #tvFc .tv-d, #tvBar .tv-btn, #tvCapasBtn, #tvCapas button')].filter(vis);
     if (!els.length) return;
     let a = document.activeElement;
     if (!els.includes(a)) { (listOpen() ? (listEl.querySelector('.sel') || els[0]) : els.find(e => e.dataset.k === 'F1') || els[0]).focus(); return; }
@@ -409,6 +494,7 @@
     if (k === 'p' || k === 'P') { if (!modalOpen()) { e.preventDefault(); setFc(fcEl.classList.contains('off')); } return; }
     if (k === 'v' || k === 'V') { if (!modalOpen()) { const b = $('visible'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
     if (k === 'i' || k === 'I') { if (!modalOpen()) { const b = $('clouds'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
+    if (/^c$/i.test(k)) { if (!modalOpen()) { e.preventDefault(); const c = $('tvCapasBtn'); if (c) c.click(); } return; }
     if (/^[uf]$/i.test(k)) { if (!modalOpen()) { e.preventDefault(); run(k.toUpperCase()); } return; }
     if (k === '[' || k === ']') { if (!modalOpen()) { e.preventDefault(); cloudStep(k === '[' ? -10 : 10); } return; }
     if (k === 'g' || k === 'G') { if (!modalOpen()) { e.preventDefault(); geoSet(!geoOn); cloudApply(); setTimeout(syncOn, 120); } return; }
