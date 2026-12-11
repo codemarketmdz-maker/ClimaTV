@@ -129,7 +129,7 @@
   }
   function clearOvl() { Object.keys(ovl).forEach(k => { URL.revokeObjectURL(ovl[k].url); delete ovl[k]; }); }
   function overlayOn() {
-    if (!GEO[cur]) return; ovOn = true; fitted = false; $('rdBar').style.display = 'block'; $('rdMin').value = String(minDbz); $('rdOp').value = String(Math.round(ovOpacity * 100));
+    if (!GEO[cur]) return; ovOn = true; fitted = true; $('rdBar').style.display = 'block'; $('rdMin').value = String(minDbz); $('rdOp').value = String(Math.round(ovOpacity * 100));
     $('rdBarL').textContent = GEO[cur].label + ' · Fuente: SMN · Posición calibrada con ciudades (error de 1 a 3 km).'; closeIt(true); show(frames.length - 1); prerender();
   }
   function overlayOff() { ovOn = false; ovTok++; stop(); $('rdBar').style.display = 'none'; const m = mapObj(); if (ovLayer && m) m.removeLayer(ovLayer); ovLayer = null; clearOvl(); }
@@ -326,34 +326,43 @@
     const ref = $('layerBtn'); if (ref && ref.parentNode) ref.parentNode.insertBefore(b, ref); else document.body.appendChild(b);
   }
   g.openRadar = openIt;
-  let allL = [], allT = null, allN = 0;
+  /* todos los radares, con cuadros para animar (los 10 últimos) */
+  let allL = [], allN = 0;
+  const stamp = f => (/\d{8}_\d{4}/.exec(f) || [''])[0];
   g.rdTodos = async function (on) {
-    const my = ++allN, m = mapObj(); clearInterval(allT);
-    const drop = () => { allL.forEach(l => { m.removeLayer(l); URL.revokeObjectURL(l._url); }); allL = []; };
-    if (!on) { drop(); return ''; }
-    const paint = async () => {
-      const next = [], info = [];
-      for (const [id, z, name] of [['COMP_CEN', 340, 'Mosaico Centro'], ['RMA19_240', 345, 'Santa Rosa']]) {
-        try {
-          const j = await (await fetch(base() + '/radar/list?id=' + id, { cache: 'no-store' })).json(), f = j.list[0];
-          const x = await fetch(base() + '/radar/img?f=' + encodeURIComponent(f)); if (!x.ok) throw 0;
-          const u = URL.createObjectURL(await x.blob()), im = await loadImg(u); URL.revokeObjectURL(u);
-          const cv = document.createElement('canvas'); cv.width = im.naturalWidth; cv.height = im.naturalHeight;
-          const cx = cv.getContext('2d'); cx.drawImage(im, 0, 0);
-          const o = build(cx.getImageData(0, 0, cv.width, cv.height).data, cv.width, cv.height, GEO[id], minDbz, GEO[id].nmax);
-          cv.width = o.nx; cv.height = o.ny; cv.getContext('2d').putImageData(new ImageData(o.rgba, o.nx, o.ny), 0, 0);
-          const blob = await new Promise(r => cv.toBlob(r));
-          next.push(g.L.imageOverlay(URL.createObjectURL(blob), [[o.latMin, o.lonMin], [o.latMax, o.lonMax]], { opacity: ovOpacity, interactive: false, zIndex: z }));
-          info.push(name + ': ' + when(f));
-        } catch (e) { info.push(name + ': sin datos'); }
+    const my = ++allN, m = mapObj();
+    allL.forEach(l => { m.removeLayer(l); URL.revokeObjectURL(l._url); }); allL = [];
+    if (!on) return null;
+    const sets = [];
+    for (const [id, z] of [['COMP_CEN', 340], ['RMA19_240', 345]]) {
+      try {
+        const j = await (await fetch(base() + '/radar/list?id=' + id, { cache: 'no-store' })).json(), fr = [];
+        for (const f of j.list.slice(0, 10).reverse()) {
+          try {
+            const x = await fetch(base() + '/radar/img?f=' + encodeURIComponent(f)); if (!x.ok) continue;
+            const u = URL.createObjectURL(await x.blob()), im = await loadImg(u); URL.revokeObjectURL(u);
+            const cv = document.createElement('canvas'); cv.width = im.naturalWidth; cv.height = im.naturalHeight;
+            const cx = cv.getContext('2d'); cx.drawImage(im, 0, 0);
+            const o = build(cx.getImageData(0, 0, cv.width, cv.height).data, cv.width, cv.height, GEO[id], minDbz, GEO[id].nmax * 1.6 | 0);
+            cv.width = o.nx; cv.height = o.ny; cv.getContext('2d').putImageData(new ImageData(o.rgba, o.nx, o.ny), 0, 0);
+            const blob = await new Promise(r => cv.toBlob(r));
+            if (my !== allN) return null;
+            const l = g.L.imageOverlay(URL.createObjectURL(blob), [[o.latMin, o.lonMin], [o.latMax, o.lonMax]], { opacity: 0, interactive: false, zIndex: z }).addTo(m);
+            allL.push(l); fr.push({ f, l });
+          } catch (e) { }
+        }
+        if (fr.length) sets.push(fr);
+      } catch (e) { }
+    }
+    if (my !== allN || !sets.length) return null;
+    const times = sets[0];
+    return {
+      n: times.length,
+      label: i => when(times[i].f),
+      show(i) {
+        const t = stamp(times[i].f);
+        sets.forEach(fr => { let k = 0; fr.forEach((c, q) => { if (stamp(c.f) <= t) k = q; }); if (i === times.length - 1) k = fr.length - 1; fr.forEach((c, q) => c.l.setOpacity(q === k ? ovOpacity : 0)); });
       }
-      if (my !== allN) return '';
-      drop(); allL = next; allL.forEach(l => l.addTo(m));
-      return next.length ? info.join(' | ') : '';
     };
-    allT = setInterval(paint, REFRESH);
-    return paint();
   };
-  g.addEventListener('load', () => { init(); if (/(^|[#&])diag\b/.test(location.hash)) { openIt(); setTimeout(diag, 400); } setTimeout(watchTick, 4000); setInterval(() => { if (!document.hidden) watchTick(); }, 5 * 60e3); document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - wLast > 6 * 60e3) watchTick(); }); });
-  g.radarWatchNow = () => watchTick();
 })(window);

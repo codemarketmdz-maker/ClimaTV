@@ -399,8 +399,8 @@
     rayG.clearLayers();
     if (d.error) { rayTxt = d.error === 'nourl' ? 'La fuente de rayos todavía no está configurada.' : 'No pude consultar los rayos ahora.'; if (announce) toast(rayTxt); syncUI(); return; }
     const now = Date.now() / 1000; let c0 = { lat: -32.89, lon: -68.85 }; try { const l = cur(); if (l && l.lat != null) c0 = l; } catch (e) { }
-    const all = (d.flashes || []).filter(f => now - f[2] <= 3600 && Math.abs(f[0] - c0.lat) <= 2.8 && Math.abs(f[1] - c0.lon) <= 3.4);
-    const fl = all.sort((a, b) => b[2] - a[2]).slice(0, 700).reverse();
+    const all = (d.flashes || []).filter(f => now - f[2] <= 3600);
+    const fl = all.sort((a, b) => b[2] - a[2]).slice(0, 2500).reverse();
     fl.forEach(f => {
       const m = (now - f[2]) / 60, col = m <= 10 ? '#ffffff' : m <= 30 ? '#ffd600' : '#ff7043', sz = m <= 10 ? 20 : m <= 30 ? 17 : 14;
       L.marker([f[0], f[1]], { icon: L.divIcon({ className: 'mx-ray', html: boltSvg(col, sz), iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2] }), interactive: false, keyboard: false, opacity: m <= 30 ? 1 : .8 }).addTo(rayG);

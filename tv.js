@@ -22,7 +22,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=18'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=19'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -100,12 +100,14 @@
     ['curv', 'Curvas de nivel', 'https://a.tile.opentopomap.org/{z}/{x}/{y}.png', 17],
     ['calle', 'Calles', 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', 19]
   ];
-  let baseK = LSget('tv_capa') || 'topo', baseL = null, seaL = null, shadeL = null, nameL = null;
+  let baseK = LSget('tv_capa') || 'topo', baseL = null, seaL = null, shadeL = null, nameL = null, hdL = null;
   const flag = { sea: LSget('tv_sea') !== '0', shade: LSget('tv_shade') !== '0', name: LSget('tv_name') !== '0' };
   function layersApply() {
     const b = BASES.find(x => x[0] === baseK) || BASES[0];
     if (baseL) map.removeLayer(baseL);
     baseL = L.tileLayer(b[2], { pane: pane('tvFondo', 100), maxNativeZoom: b[3], maxZoom: 18, attribution: b[1] + ': NASA, Esri, OpenStreetMap, OpenTopoMap' }).addTo(map);
+    if (hdL) map.removeLayer(hdL);
+    hdL = b[0] === 'topo' || b[0] === 'fis' ? L.tileLayer(esri('World_Imagery'), { pane: 'tvFondo', minZoom: 8, maxZoom: 18, zIndex: 2 }).addTo(map) : null;
     [[seaL, flag.sea], [shadeL, flag.shade], [nameL, flag.name]].forEach(([l, on]) => { if (on) l.addTo(map); else map.removeLayer(l); });
   }
   /* temperatura del agua (NASA MUR): se publica con atraso, por eso pide de hace 2 días y, si falla, retrocede */
@@ -156,13 +158,38 @@
     $('tvOp').oninput = e => { cloudOp = Number(e.target.value); LSset('tv_nubes', cloudOp); cloudApply(); };
     relief(); cloudApply();
   }
-  async function allRadars() {
-    if (typeof window.rdTodos !== 'function') return;
-    radOn = !radOn; note(radOn ? 'Cargando radares…' : '');
-    const r = await window.rdTodos(radOn);
+  let anim = null, animI = 0, animT = 0, animR = 0;
+  const animStop = () => { clearInterval(animT); animT = 0; const b = $('tvPlay'); if (b) b.textContent = '▶'; };
+  function animShow(i) { if (!anim) return; animI = (i + anim.n) % anim.n; anim.show(animI); $('tvSl').value = animI; $('tvHora').textContent = anim.label(animI); }
+  function animPlay() { if (animT) return animStop(); $('tvPlay').textContent = '⏸'; animT = setInterval(() => animShow(animI + 1), 700); }
+  async function radLoad() {
+    const a = await window.rdTodos(true);
     if (!radOn) return;
-    note(r || 'No pude traer los radares.'); if (!r) { radOn = false; return; }
-    map.fitBounds([[-42, -72], [-29, -58]]);
+    if (!a) { note('No pude traer los radares.'); return; }
+    let bar = $('tvAnim');
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'tvAnim';
+      bar.innerHTML = '<button type="button" id="tvPrev" aria-label="Imagen anterior">⏮</button><button type="button" id="tvPlay" aria-label="Animar radar">▶</button><button type="button" id="tvNext" aria-label="Imagen siguiente">⏭</button><input type="range" id="tvSl" min="0" aria-label="Hora del radar"><span id="tvHora"></span>';
+      ($('mapWrap') || document.body).appendChild(bar);
+      $('tvPrev').onclick = () => { animStop(); animShow(animI - 1); };
+      $('tvNext').onclick = () => { animStop(); animShow(animI + 1); };
+      $('tvPlay').onclick = animPlay;
+      $('tvSl').oninput = e => { animStop(); animShow(+e.target.value); };
+    }
+    anim = a; bar.hidden = false; $('tvSl').max = a.n - 1; note(''); animShow(a.n - 1);
+  }
+  function allRadars() {
+    if (typeof window.rdTodos !== 'function') return;
+    radOn = !radOn; clearInterval(animR); animStop();
+    if (radOn) { note('Cargando radares…'); radLoad(); animR = setInterval(() => { if (!animT) radLoad(); }, 300000); }
+    else { window.rdTodos(false); anim = null; note(''); const b = $('tvAnim'); if (b) b.hidden = true; }
+  }
+  /* contorno de Argentina bien marcado (Natural Earth, incluye Malvinas) */
+  function borde() {
+    fetch('data/argentina.json').then(r => r.json()).then(j => {
+      const p = pane('tvBorde', 430), rend = L.svg({ pane: p });
+      [['#000', 5], ['#fff', 2.2]].forEach(([color, weight]) => L.geoJSON(j, { renderer: rend, interactive: false, style: { color, weight, fill: false } }).addTo(map));
+    }).catch(() => {});
   }
   /* Isobaras estilo mapa sinóptico: presión de modelo (Open-Meteo) en grilla de 5°, suavizada a 1° */
   const cub = (a, b, c, d, t) => b + .5 * t * (c - a + t * (2 * a - 5 * b + 4 * c - d + t * (3 * (b - c) + d - a)));
@@ -190,17 +217,6 @@
           G[y].push(cub(col[0], col[1], col[2], col[3], ty));
         }
       }
-      /* color de fondo, fila por fila en proyección Mercator */
-      const my = a => Math.log(Math.tan(Math.PI / 4 + a * Math.PI / 360)), top = my(LA + H - 1), bot = my(LA);
-      const cv = document.createElement('canvas'); cv.width = W; cv.height = 240;
-      const cx = cv.getContext('2d'), img = cx.createImageData(W, 240);
-      for (let r2 = 0; r2 < 240; r2++) {
-        const lat = (2 * Math.atan(Math.exp(top - (top - bot) * r2 / 239)) - Math.PI / 2) * 180 / Math.PI;
-        const y = cl(Math.round(lat - LA), H);
-        for (let x = 0; x < W; x++) img.data.set([...color(G[y][x]), 255], (r2 * W + x) * 4);
-      }
-      cx.putImageData(img, 0, 0);
-      L.imageOverlay(cv.toDataURL(), [[LA, LO], [LA + H - 1, LO + W - 1]], { pane: pane('tvPres', 240), opacity: .45 }).addTo(isoG);
       const rend = L.svg({ pane: pane('tvIso', 420) }), tag = (ll, cls, html) => L.marker(ll, { interactive: false, icon: L.divIcon({ className: cls, html, iconSize: [40, cls === 'tv-iso' ? 16 : 36] }) }).addTo(isoG);
       const flat = G.flat();
       for (let h = Math.ceil(Math.min(...flat) / 2) * 2; h <= Math.max(...flat); h += 2) {
@@ -214,7 +230,7 @@
           for (let k = 0; k + 1 < cut.length; k += 2) seg.push([cut[k], cut[k + 1]]);
         }
         if (!seg.length) continue;
-        L.polyline(seg, { renderer: rend, color: '#fff', weight: 1.3, opacity: .9, interactive: false }).addTo(isoG);
+        L.polyline(seg, { renderer: rend, color: '#fff', weight: 1.2, opacity: .8, interactive: false }).addTo(isoG);
         const placed = [];
         seg.forEach(s2 => { const m = s2[0]; if (placed.length < 3 && placed.every(q => Math.hypot(q[0] - m[0], q[1] - m[1]) > 25) && Math.abs(m[0] + 35) < 22) { placed.push(m); tag(m, 'tv-iso', h); } });
       }
@@ -234,7 +250,7 @@
   function isoToggle() {
     isoOn = !isoOn; clearInterval(isoT);
     if (!isoG) isoG = L.layerGroup();
-    if (isoOn) { isoG.addTo(map); note('Cargando isobaras…'); map.fitBounds([[-58, -100], [-15, -35]]); isoLoad(); isoT = setInterval(isoLoad, 1800000); }
+    if (isoOn) { isoG.addTo(map); note('Cargando isobaras…'); isoLoad(); isoT = setInterval(isoLoad, 1800000); }
     else { map.removeLayer(isoG); note(''); }
   }
 
@@ -468,7 +484,7 @@
   }
   const vis = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
   function move(dir) {
-    const els = [...document.querySelectorAll(listOpen() ? '#tvList button' : '#tvSel, #tvFt, #tvFc .tv-d, #tvBar .tv-btn, #tvCapasBtn, #tvCapas button')].filter(vis);
+    const els = [...document.querySelectorAll(listOpen() ? '#tvList button' : '#tvSel, #tvFt, #tvFc .tv-d, #tvBar .tv-btn, #tvCapasBtn, #tvCapas button, #tvAnim button')].filter(vis);
     if (!els.length) return;
     let a = document.activeElement;
     if (!els.includes(a)) { (listOpen() ? (listEl.querySelector('.sel') || els[0]) : els.find(e => e.dataset.k === 'F1') || els[0]).focus(); return; }
@@ -525,6 +541,7 @@
     setInterval(tipCells, 700);
     brand();
     build();
+    safe(borde);
     safe(() => map.keyboard.disable());                      // las flechas mueven el foco, no el mapa
     idx = DEPS.length - 1;   // al abrir: todo el país
     markSel(); choose(idx, true); syncOn();
