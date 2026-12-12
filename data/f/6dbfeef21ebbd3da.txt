@@ -87,31 +87,6 @@ h1{
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Curaco - Lihuel Calel.RIO NEGRO: Avellaneda.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1934_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
 TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -124,31 +99,6 @@ Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Rio Cua
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1941_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz - Rivadavia - San Carlos - Santa Rosa.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1926_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -187,18 +137,43 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS</div>
+TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</div>
 
 <div class="fecha">
 </div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - La Capital - Las Colonias - San Jeronimo - San Martin.ENTRE RIOS: Diamante - Parana.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Curaco - Lihuel Calel.RIO NEGRO: Avellaneda.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1836_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1934_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz.SAN LUIS: Belgrano - Cnel Pringles - Juan M. de Pueyrredon.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_2038_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -249,6 +224,31 @@ Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: San Cr
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1919_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz - Rivadavia - San Carlos - Santa Rosa.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1926_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -7784,6 +7784,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a68f8c8d3909706c',t:'MTc5NzEwODA3Nw==',u:'01a26bfd145c7173916475683fbdf0d8',ut:'Cu2ErDikfCDDoLVGSznOd_c8jhiRIh5qjkgZEu1jxb51kIQHikXN9-W7-FiXBRqgqtS3VGKfVRdC7vZj-TJUbmTohjT3Emfd1LGOrOADd8igiRmnnwuXdiSoNB6Q9LGPLNoNO1tpsEfseKmDOmP0UZKtkK96TbxqXyPG6TVq1Bl4lWHZfXmOcq241kPq5nErzQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a68f8c8d3909706c',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a68f93b00a20b3d0',t:'MTc5NzEwODM2OQ==',u:'01a26c018a217121ada59027573dba18',ut:'Cr65zDEzz11J-6LYUMGZ10MJCOYoQfTEPVDrYmRNwiSczo5bVQV-kxKlhk7k7_ZFonD_YUKVOkxinRD6pST8klsKTka7UxYDgYX6e5fNSTmAMsWaNVR846b072b1IqDCJF-ZkEWqse2zcNW1UCS7vXLSplwxizmCV3tTyj-WmISTMK-Y0Z83Djc8mrlFRLicLQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a68f93b00a20b3d0',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
