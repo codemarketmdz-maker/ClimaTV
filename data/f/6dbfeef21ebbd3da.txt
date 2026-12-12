@@ -137,31 +137,6 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Rio Primero.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1243_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
 Tormentas</div>
 
 <div class="fecha">
@@ -273,7 +248,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_59.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_58.xml" target="_blank">
 
 Ver XML CAP
 
@@ -323,7 +298,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_52.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_59.xml" target="_blank">
 
 Ver XML CAP
 
@@ -348,7 +323,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_58.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_52.xml" target="_blank">
 
 Ver XML CAP
 
@@ -398,7 +373,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_49.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_50.xml" target="_blank">
 
 Ver XML CAP
 
@@ -548,7 +523,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_50.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_61.xml" target="_blank">
 
 Ver XML CAP
 
@@ -573,7 +548,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_61.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_49.xml" target="_blank">
 
 Ver XML CAP
 
@@ -648,7 +623,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_64.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_63.xml" target="_blank">
 
 Ver XML CAP
 
@@ -948,7 +923,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_42.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_64.xml" target="_blank">
 
 Ver XML CAP
 
@@ -973,7 +948,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_63.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_42.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2123,7 +2098,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_84.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_83.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3419,11 +3394,11 @@ Sat, 12 Dec 2026 13:00:05 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas fuertes, algunas severas. Las mismas podrían estar acompañadas por precipitaciones abundantes en cortos períodos, caída de granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y frecuente actividad eléctrica. Se esperan valores de precipitación acumulada entre 70 y 100 mm, que pueden excederse en forma puntual.</div>
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124843_Tormenta_Llanura_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_84.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3444,11 +3419,11 @@ Sat, 12 Dec 2026 13:00:05 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+El área será afectada por tormentas fuertes, algunas severas. Las mismas podrían estar acompañadas por precipitaciones abundantes en cortos períodos, caída de granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y frecuente actividad eléctrica. Se esperan valores de precipitación acumulada entre 70 y 100 mm, que pueden excederse en forma puntual.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_83.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4098,7 +4073,7 @@ El área será afectada por tormentas fuertes, algunas severas. Las mismas podr�
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_3.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_2.xml" target="_blank">
 
 Ver XML CAP
 
@@ -8023,7 +7998,7 @@ El área será afectada por tormentas fuertes, algunas severas. Las mismas podr�
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124859_Tormenta_Patagonia_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124843_Tormenta_Llanura_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -8109,6 +8084,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a68d2c705a9910de',t:'MTc5NzA4MzE2OQ==',u:'01a26a810240710c8b095b5b56a383c8',ut:'CoqKVQGotlDGVoruxj10_pMNT7Rax8P_mW_G8oUS1kgPbktuJcCkLRXyxMoNL_HBrUp_Xu4VtwSp4ICmhsGObMmsWHT1MfZO8LbOXywA4z-EELvjrcf0C22VBW0Ecav5ShsXKiY5O_RCZo0dVPFnVl2oWhmH8TAXcaPXGc9ISAjOVLnINRXVIXOHLF1LUOb-6w',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a68d2c705a9910de',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a68d33d51a7999a0',t:'MTc5NzA4MzQ3Mg==',u:'01a26a85a4b3726ca8b174fbb1b0589d',ut:'CszSe5jXmYpGZog5OAWI_Lpl-N32RQjOrl5StncRBDkSIiX8da-bY7cCo97pY58po9TnvABYWZeP0C_MqjOnX5ReGHRBio6tgs__UDYC2s3CEjLYWVlKim5JlhAsIw-iW5D-YbeRApcczTVaYAAL9nlnxvuK-o2ov-lFFYCCY7qgY75mLp6Yusre3W3XzkWjNQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a68d33d51a7999a0',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
