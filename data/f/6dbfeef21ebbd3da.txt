@@ -119,11 +119,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: RIO NEGRO: Avellaneda - El Cuy - Gral Roca.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Curaco.RIO NEGRO: Gral Roca.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1740_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1847_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -149,6 +149,31 @@ Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Rivadav
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1755_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: RIO NEGRO: Avellaneda - El Cuy - Gral Roca.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1740_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -298,31 +323,6 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_52.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Sat, 12 Dec 2026 18:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_53.xml" target="_blank">
 
 Ver XML CAP
@@ -349,6 +349,31 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_45.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Sat, 12 Dec 2026 18:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_52.xml" target="_blank">
 
 Ver XML CAP
 
@@ -648,7 +673,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_57.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_58.xml" target="_blank">
 
 Ver XML CAP
 
@@ -923,7 +948,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_58.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_36.xml" target="_blank">
 
 Ver XML CAP
 
@@ -948,7 +973,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_36.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_57.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3262,18 +3287,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-Lluvias</div>
+Tormentas</div>
 
 <div class="fecha">
 Sat, 12 Dec 2026 18:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por lluvias de variada intensidad. Se prevén valores de precipitación acumulada entre 10 y 20 mm, pudiendo ser superados de manera local. No se descarta la probabilidad de tormentas embebidas.</div>
+El área será afectada por tormentas fuertes, algunas localmente severas. Las mismas estarán acompañadas por abundantes precipitaciones en cortos períodos, actividad eléctrica frecuente, granizo de diversos tamaños y ráfagas muy intensas que pueden superar los 90 km/h. Se prevén valores de precipitación acumulada entre 40 y 60 mm, que pueden excederse de forma local.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Lluvia_Patagonia_alertas_alertas_4.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162508_Tormenta_Cordillera_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3898,7 +3923,7 @@ El área será afectada por lluvias de variada intensidad. Se prevén valores de
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Lluvia_Patagonia_alertas_alertas_3.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Lluvia_Patagonia_alertas_alertas_4.xml" target="_blank">
 
 Ver XML CAP
 
@@ -5787,18 +5812,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-Tormentas</div>
+Lluvias</div>
 
 <div class="fecha">
 Sat, 12 Dec 2026 18:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas fuertes, algunas localmente severas. Las mismas estarán acompañadas por abundantes precipitaciones en cortos períodos, actividad eléctrica frecuente, granizo de diversos tamaños y ráfagas muy intensas que pueden superar los 90 km/h. Se prevén valores de precipitación acumulada entre 40 y 60 mm, que pueden excederse de forma local.</div>
+El área será afectada por lluvias de variada intensidad. Se prevén valores de precipitación acumulada entre 10 y 20 mm, pudiendo ser superados de manera local. No se descarta la probabilidad de tormentas embebidas.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162508_Tormenta_Cordillera_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212162509_Lluvia_Patagonia_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
 
@@ -7734,6 +7759,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a68eeb375e87e03a',t:'MTc5NzEwMTQ2OQ==',u:'01a26b983e9d7169b030590df48b06c4',ut:'ChbBR8eaL1jK1l_dQ8jp1DdVl8QLa7kzmou6MlUxAtI4Gu8MDqHdCTHHEd2nTao9ng676dZYLKVDkzUF6PqdGaFHnr8_-1RwpDBLrGNv4Rtpi_Or_ESLuwRzsq-kTOXzUZ_TKBjh3sB58FaajcE4Q_Uf4E000JCKQPKOaxGA5VIzqi1xk2XYhmcEWBTy2ibcxQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a68eeb375e87e03a',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a68ef299ec80bd97',t:'MTc5NzEwMTc3MQ==',u:'01a26b9cdfb974708e9d1256c9221e2a',ut:'CilGe0MwGr8wE3S9pFV7tbs7zrA6E1IHZZvHqDY3JrqDVFuTufPPs_npZUQAX-THZD8OIxjN4YTBH3HJJ2rzbjAigMDmS3f-CZ919rEw_hpXZLtp4iTDLnOO_Bo93o1Sl1-cPM2g-CI1IMHX3kItpN_tF7t99D9Z4oTWLMmtTqMMhSgGyuvYWC7R76PBf-rhdA',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a68ef299ec80bd97',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
