@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sun, 13 Dec 2026 18:14:31 GMT</pubDate>
+<pubDate>Sun, 13 Dec 2026 18:20:34 GMT</pubDate>
 
-<lastBuildDate>Sun, 13 Dec 2026 18:14:31 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 18:20:34 GMT</lastBuildDate>
 
 
 <item>
@@ -35,6 +35,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando - Tapenaga.SANTA FE: Gral Obligado - Vera.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1805_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1815_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando - Tapenaga.SANTA FE: Gral Obligado - San Javier - San Justo - Vera.CORRIENTES: Bella Vista - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Paso de los Libres - Sauce.ENTRE RIOS: Concordia - Federacion - Federal - La Paz - S. J. de Feliciano.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1815_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
