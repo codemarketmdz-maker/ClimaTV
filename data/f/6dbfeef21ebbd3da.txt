@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sun, 13 Dec 2026 20:12:55 GMT</pubDate>
+<pubDate>Sun, 13 Dec 2026 20:20:34 GMT</pubDate>
 
-<lastBuildDate>Sun, 13 Dec 2026 20:12:55 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1911_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Empedrado - Goya - Ituzaingo - Lavalle - Mburucuya - Mercedes - Paso de los Libres - Saladas - San Luis del Palmar - San Martin - San Roque.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1911_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Sun, 13 Dec 2026 20:20:34 GMT</lastBuildDate>
 
 
 <item>
@@ -63,12 +46,29 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1815_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2018_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando - Tapenaga.SANTA FE: Gral Obligado - San Javier - San Justo - Vera.CORRIENTES: Bella Vista - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Paso de los Libres - Sauce.ENTRE RIOS: Concordia - Federacion - Federal - La Paz - S. J. de Feliciano.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Paso de los Libres - Sauce.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1815_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2018_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1911_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Empedrado - Goya - Ituzaingo - Lavalle - Mburucuya - Mercedes - Paso de los Libres - Saladas - San Luis del Palmar - San Martin - San Roque.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1911_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
