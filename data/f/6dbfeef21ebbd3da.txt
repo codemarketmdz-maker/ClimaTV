@@ -87,6 +87,81 @@ h1{
 <div class="item">
 
 <div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Gdor Dupuy.LA PAMPA: Conhelo - Loventue - Parera - Realico - Santa Rosa - Toay - Trenel.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2223_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Cmte Fernandez - Independencia - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - San Fernando - Sargento Cabral - Tapenaga.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2213_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Empedrado - Goya - Gral Alvear - Gral Paz - Ituzaingo - Lavalle - Mburucuya - Mercedes - Monte Caseros - Paso de los Libres - Saladas - San Luis del Palmar - San Martin - San Miguel - San Roque.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2308_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -144,111 +219,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Cmte Fernandez - Independencia - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - San Fernando - Sargento Cabral - Tapenaga.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2213_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
 Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear - La Paz - San Rafael - Santa Rosa.SAN LUIS: Gdor Dupuy - Juan M. de Pueyrredon.</div>
 
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2216_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Gdor Dupuy.LA PAMPA: Conhelo - Loventue - Parera - Realico - Santa Rosa - Toay - Trenel.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2223_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Obligado - Vera.CORRIENTES: Bella Vista - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Paso de los Libres - San Roque - Sauce.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2227_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Concepcion - Corrientes - Curuzu Cuatia - Empedrado - Goya - Gral Alvear - Ituzaingo - Lavalle - Mburucuya - Mercedes - Paso de los Libres - Saladas - San Luis del Palmar - San Martin - San Miguel - San Roque.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2110_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -299,6 +274,31 @@ Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Al
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2118_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Obligado - Vera.CORRIENTES: Bella Vista - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Paso de los Libres - San Roque - Sauce.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2227_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3459,6 +3459,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6989f5d0d08dfd2',t:'MTc5NzIwMzIyMA==',u:'01a271a8d62f74cba46dc1a8f24dd345',ut:'ChGHWgW-04FHZWzuPkVjoGKeoT5Zhl9aCofjekF1oXmqe9nQiVqLbA9uxMwsGZF5ilWvb3w0kSITaan49S190lTBUkUAbVVFmu8CBpZyJrNICjn2pqE0D4wzyq_2642ih0mIfgfS7UxPXT3YMtnvWAHD6PCk6PbeCo8Oot-OTOuXasrsb2ikm4GMoRLxb7198g',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6989f5d0d08dfd2',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a698a5833e35ef28',t:'MTc5NzIwMzQ3MQ==',u:'01a271acae18740ea427e3435d8b6bd7',ut:'Cnno_mN0bXD3hlIYztAbSv3DTWOQxPYfXpHWi5h_9GX5K5u_RmrGvTVjmlA2dLrDZ1wwfzeFq0ez_3wiZLjqHZwvpsz3wTB_eRN135oEEHXbviuTebku38NfueDrLAEjnfvH9XH6rLY0wUYw5sZ4fvvQJmuDv6o_wdoGw0d1PpqV396HuhetwikHOOjZ4prEjQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a698a5833e35ef28',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
