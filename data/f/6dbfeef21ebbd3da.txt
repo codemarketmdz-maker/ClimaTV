@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Mon, 14 Dec 2026 19:36:54 GMT</pubDate>
+<pubDate>Mon, 14 Dec 2026 19:46:07 GMT</pubDate>
 
-<lastBuildDate>Mon, 14 Dec 2026 19:36:54 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 19:46:07 GMT</lastBuildDate>
 
 
 <item>
@@ -52,6 +52,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Castelli - Chascomus - Dolores - Gral Lavalle - Lezama - Punta Indio - Tordillo.RIO DE LA PLATA: Rio de la Plata Exterior.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1904_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1942_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Chascomus - Magdalena - Punta Indio.RIO DE LA PLATA: Rio de la Plata Exterior - Rio de la Plata Interior.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1942_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
