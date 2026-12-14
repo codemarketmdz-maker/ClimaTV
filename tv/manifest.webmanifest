@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "JARAtiempoMDZ · TV",
-  "short_name": "JARAtiempoMDZ",
-  "description": "Versión para TV y PC de TiempoMDZ: mapa, radar, satélite, rayos y pronóstico por departamento de Mendoza.",
+  "name": "RadAR · TV",
+  "short_name": "RadAR",
+  "description": "Versión para TV y PC de TiempoMDZ: mapa, radar, satélite, rayos y pronóstico de argentina.",
   "lang": "es-AR",
   "start_url": "./",
   "scope": "../",
