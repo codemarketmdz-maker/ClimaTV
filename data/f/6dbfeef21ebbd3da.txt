@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Mon, 14 Dec 2026 10:24:10 GMT</pubDate>
+<pubDate>Mon, 14 Dec 2026 10:30:10 GMT</pubDate>
 
-<lastBuildDate>Mon, 14 Dec 2026 10:24:10 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 10:30:10 GMT</lastBuildDate>
 
 
 <item>
@@ -35,23 +35,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Cmte Fernandez - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - San Fernando - Sargento Cabral.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1007_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0935_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Chamical - Gral Belgrano.CORDOBA: Cruz del Eje - Minas.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0935_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -80,12 +63,29 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0921_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1021_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: MISIONES: 25 de Mayo - Cainguas - El Dorado - Gral Manuel Belgrano - Guarani - Iguazu - Ldor Gral San Martin - Montecarlo - San Pedro.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: MISIONES: 25 de Mayo - Cainguas - Guarani - Ldor Gral San Martin - Montecarlo - San Pedro.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0921_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1021_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0935_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Chamical - Gral Belgrano.CORDOBA: Cruz del Eje - Minas.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0935_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
