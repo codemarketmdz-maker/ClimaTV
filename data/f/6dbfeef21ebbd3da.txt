@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Mon, 14 Dec 2026 11:41:34 GMT</pubDate>
+<pubDate>Mon, 14 Dec 2026 11:50:22 GMT</pubDate>
 
-<lastBuildDate>Mon, 14 Dec 2026 11:41:34 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 11:50:22 GMT</lastBuildDate>
 
 
 <item>
@@ -35,23 +35,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: La Rioja.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1135_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1007_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Cmte Fernandez - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - San Fernando - Sargento Cabral.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1007_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -78,14 +61,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1043_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1007_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: Bermejo.CORRIENTES: Beron de Astrada - Corrientes - Gral Paz - Itati - San Cosme - San Luis del Palmar.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Cmte Fernandez - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - San Fernando - Sargento Cabral.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1043_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1007_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
