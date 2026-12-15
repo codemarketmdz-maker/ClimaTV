@@ -98,7 +98,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_5.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_5.xml" target="_blank">
 
 Ver XML CAP
 
@@ -123,7 +123,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_4.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_4.xml" target="_blank">
 
 Ver XML CAP
 
@@ -148,7 +148,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_3.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
 
@@ -173,7 +173,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_2.xml" target="_blank">
 
 Ver XML CAP
 
@@ -198,7 +198,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_6.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_6.xml" target="_blank">
 
 Ver XML CAP
 
@@ -223,7 +223,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_7.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_7.xml" target="_blank">
 
 Ver XML CAP
 
@@ -248,7 +248,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_11.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_11.xml" target="_blank">
 
 Ver XML CAP
 
@@ -273,7 +273,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_10.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_10.xml" target="_blank">
 
 Ver XML CAP
 
@@ -298,7 +298,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_9.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_9.xml" target="_blank">
 
 Ver XML CAP
 
@@ -323,7 +323,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_8.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_8.xml" target="_blank">
 
 Ver XML CAP
 
@@ -348,7 +348,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030647_Tormenta_Llanura_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -373,7 +373,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_11.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_11.xml" target="_blank">
 
 Ver XML CAP
 
@@ -398,7 +398,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_5.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_5.xml" target="_blank">
 
 Ver XML CAP
 
@@ -423,7 +423,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_4.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_4.xml" target="_blank">
 
 Ver XML CAP
 
@@ -448,7 +448,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_3.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
 
@@ -473,7 +473,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_2.xml" target="_blank">
 
 Ver XML CAP
 
@@ -498,7 +498,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_6.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_6.xml" target="_blank">
 
 Ver XML CAP
 
@@ -523,7 +523,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_7.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_7.xml" target="_blank">
 
 Ver XML CAP
 
@@ -548,7 +548,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_10.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_10.xml" target="_blank">
 
 Ver XML CAP
 
@@ -573,7 +573,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_9.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_9.xml" target="_blank">
 
 Ver XML CAP
 
@@ -598,7 +598,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_8.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_8.xml" target="_blank">
 
 Ver XML CAP
 
@@ -623,7 +623,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://w3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261215030603_Tormenta_Patagonia_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -634,6 +634,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6a28d04d9a4c3af',t:'MTc5NzMwNzMyNg==',u:'01a277dd5f1174d28bc79580122a8578',ut:'CuE2y8pvb1m9LxPct1jU6xH5WOKtNfU_hgYuzLmK1vLsvUPAJOzk3skkSBPfCxwF0yDLRDUBCBmoIjasb8g8uCtfuKZlGT0wm2d4U3KMJxKtZcZFVM2yjBYPkF0LdI6MNxyqe6FZ9JsJ-zpYyPlrzZYErnWfXdj6oBCJPKilG7PLz2d2dA-CX2iaudlki9XG0Q',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6a28d04d9a4c3af',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6a29a7e4f8aa8a1',t:'MTc5NzMwNzg3OA==',u:'01a277e5cafe71dea786b7273f9443b6',ut:'CvlbFo7gg11PjbyitNd3R3We_9BSS6Chu6Ky3t0HcgspEB-F-c6izpPRKYa-8b6EtKruL-P32il53Dt678AHKSLITESoXjkCPqyd-F0mK8UNPjQ3YaVJomRON9OsWlNcK56SYw5ISNqbXjTby3GL-qFyyXijTg750GX624BMv66_dq1rgAPsdnUtzbvXRC_zNA',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6a29a7e4f8aa8a1',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
