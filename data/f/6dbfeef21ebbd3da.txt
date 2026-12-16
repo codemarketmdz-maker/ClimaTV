@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Wed, 16 Dec 2026 16:43:55 GMT</pubDate>
+<pubDate>Wed, 16 Dec 2026 16:50:13 GMT</pubDate>
 
-<lastBuildDate>Wed, 16 Dec 2026 16:43:55 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 16:50:13 GMT</lastBuildDate>
 
 
 <item>
