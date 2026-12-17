@@ -94,11 +94,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Cnel Dorrego - Crel Pringles.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Bahia Blanca - Cnel Suarez - Crel Pringles - Saavedra - Tornquist.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_1452_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_1400_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -119,11 +119,36 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Bahia Blanca - Cnel Suarez - Crel Pringles - Saavedra - Tornquist.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Gral Alvarado - Gral Pueyrredon.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_1400_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_1543_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Cnel Dorrego - Crel Pringles.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_1452_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -298,7 +323,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_28.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_27.xml" target="_blank">
 
 Ver XML CAP
 
@@ -398,7 +423,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_27.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_36.xml" target="_blank">
 
 Ver XML CAP
 
@@ -423,7 +448,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_36.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_28.xml" target="_blank">
 
 Ver XML CAP
 
@@ -798,7 +823,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_21.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_20.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1248,7 +1273,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_20.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_49.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1273,7 +1298,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_49.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_21.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1473,7 +1498,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_51.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_52.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2348,7 +2373,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_52.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093143_Tormenta_Llanura_alertas_alertas_98.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2373,7 +2398,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093143_Tormenta_Llanura_alertas_alertas_98.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217093144_Tormenta_Patagonia_alertas_alertas_51.xml" target="_blank">
 
 Ver XML CAP
 
@@ -5559,6 +5584,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6b70f232976a1bb',t:'MTc5NzUyMjM3MQ==',u:'01a284aeb23d761dbf31ec25ed5908fa',ut:'CkJ9kMD8SKAJuzXFhxYXX5fb0Yy1QFyPYzGCoaaypwBKQwmS4WabI7mGfjszL2BnmQBlFrd09KHdH8zFTaNXbfiCXypPLXCEy9iKYsFxpTV1Fz9o6hT7ZX22BnF8dSJYYkkf6eYFSexnDEo-gzQBz9dpJFAnrh9G9SgjrDw34QxqmLBw5jczG4YfjOh3QRNnpQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6b70f232976a1bb',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6b716bf39493a24',t:'MTc5NzUyMjY4Mg==',u:'01a284b3739873728dede79e434adaf1',ut:'Cqj9lFmTYxtFoFuSeJeoWDFYlQTHPLrlJXQgRRRTuYWJO8lATtVf609_grHm8lo6YIYrOxoHAI47mH9m_bwbiJ8QutHCjUn5GdV5qK6uiNuuVy2BXaCTnxuI1P8TrQgaC_kyJtiZnibU_4bGlEwsLwhYwCIQgclMIPLiavLe2TJbNSJB4DeeYyx_cOT3qGUoZA',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6b716bf39493a24',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
