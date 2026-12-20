@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sun, 20 Dec 2026 03:11:36 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 03:18:33 GMT</pubDate>
 
-<lastBuildDate>Sun, 20 Dec 2026 03:11:36 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 03:18:33 GMT</lastBuildDate>
 
 
 <item>
@@ -35,23 +35,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Curaco - Limay Mahuida - Puelen.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0232_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0133_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear.SAN LUIS: Gdor Dupuy - Gral Pedernera - Juan M. de Pueyrredon.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0133_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -78,14 +61,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0214_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0133_cap_es.xml</link>
 
 
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear.SAN LUIS: Gdor Dupuy - Gral Pedernera - Juan M. de Pueyrredon.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0214_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0133_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
