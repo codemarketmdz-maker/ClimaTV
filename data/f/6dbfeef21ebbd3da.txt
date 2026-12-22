@@ -87,18 +87,18 @@ h1{
 <div class="item">
 
 <div class="titulo">
-TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
 </div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Javier - San Justo.CORRIENTES: Esquina.CORDOBA: San Justo.ENTRE RIOS: La Paz.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - San Martin.CORDOBA: San Justo.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1611_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1805_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -7684,6 +7684,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6e116c8ff031277',t:'MTc5Nzk2MzA4Ng==',u:'01a29ef379a7746b82a56e2e12a8ff6e',ut:'CtsDNRYCQqrHxfVSZF6IyIk-97-PeY7VvoW_g1ca7nSaWQ_n3TH5_csz2u1Y0V7UkupXoTl1JpceECmWzpgy-ReEZNJsflf2Jj4i3UMoyaJWffp8l2Hqzb6Lv8s-p0uqyy9qlcyRCUrctXCYs8dT9x-TJoS51wwGPwDOGuvOTcsR6p6MkEchhfODBWpaefgpJQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6e116c8ff031277',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6e11dd86c5c1425',t:'MTc5Nzk2MzM3NQ==',u:'01a29ef7e6607483a0e1a3e9d03f74cc',ut:'CvApV-eaTC8OwerO9FXiE2t-SLze-2ZLAXOIHDyNAkBel1m4WEWzdnXCnu2S8IxMirJDTflYwNFvV4dxoNxyaWAB6cWUlK-Rfd8FPyg50cCs5NacsaRl3xjf3FxjCu71G5H5aViaSX9n41fx2x1R0pu4ZyMr0JXbzgbb0iLwDbdFUvY0ezZUpVxb2skdqLSHKg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6e11dd86c5c1425',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
