@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Tue, 22 Dec 2026 01:47:42 GMT</pubDate>
+<pubDate>Tue, 22 Dec 2026 01:52:43 GMT</pubDate>
 
-<lastBuildDate>Tue, 22 Dec 2026 01:47:42 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:52:43 GMT</lastBuildDate>
 
 
 <item>
@@ -35,6 +35,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: ENTRE RIOS: Colon - Concepcion del Ururguay - Gualeguay - Gualeguaychu - Tala - Villaguay.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0032_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0041_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Jeronimo - San Justo - San Martin.CORDOBA: San Justo.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0041_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -95,14 +112,14 @@
 <item>
 
 
-<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0041_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0145_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Jeronimo - San Justo - San Martin.CORDOBA: San Justo.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Gral San Martin - Rosario V. Penaloza.CORDOBA: Pocho - San alberto - San Javier.SAN LUIS: Ayacucho - Junin.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0041_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0145_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -437,12 +454,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_86.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_87.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_86.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_87.xml</guid>
 
 <pubDate>Tue, 22 Dec 2026 01:00:02 GMT</pubDate>
 
@@ -641,12 +658,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_66.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_86.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_66.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_86.xml</guid>
 
 <pubDate>Tue, 22 Dec 2026 01:00:02 GMT</pubDate>
 
@@ -658,12 +675,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_87.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_66.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_87.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Patagonia_alertas_alertas_66.xml</guid>
 
 <pubDate>Tue, 22 Dec 2026 01:00:02 GMT</pubDate>
 
