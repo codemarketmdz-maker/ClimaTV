@@ -19,9 +19,43 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Tue, 22 Dec 2026 15:17:15 GMT</pubDate>
+<pubDate>Tue, 22 Dec 2026 15:22:51 GMT</pubDate>
 
-<lastBuildDate>Tue, 22 Dec 2026 15:17:15 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:22:51 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1519_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Ituzaingo - San Martin - Santo Tome.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1519_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1421_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Rio Cuarto - San Javier.SAN LUIS: Chacabuco - Junin - Ldor Gral San Martin.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1421_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -63,46 +97,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1421_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Rio Cuarto - San Javier.SAN LUIS: Chacabuco - Junin - Ldor Gral San Martin.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1421_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1411_cap_es.xml</link>
 
 
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Javier - San Justo - Vera.CORDOBA: Rio Primero - San Justo.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1411_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1319_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Concepcion - Empedrado - Gral Alvear - Gral Paz - Ituzaingo - Mburucuya - Mercedes - Saladas - San Luis del Palmar - San Martin - San Miguel - Santo Tome.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1319_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
