@@ -187,31 +187,6 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: MISIONES: El Dorado - Gral Manuel Belgrano - Guarani - Iguazu - Montecarlo - San Pedro.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1301_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
 Tormentas</div>
 
 <div class="fecha">
@@ -423,7 +398,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_21.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_22.xml" target="_blank">
 
 Ver XML CAP
 
@@ -544,11 +519,11 @@ Tue, 22 Dec 2026 15:00:03 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</div>
+El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 180 mm, que pueden ser superados en forma puntual.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_33.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_21.xml" target="_blank">
 
 Ver XML CAP
 
@@ -594,11 +569,11 @@ Tue, 22 Dec 2026 15:00:03 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 180 mm, que pueden ser superados en forma puntual.</div>
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_22.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_33.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1073,7 +1048,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_12.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_13.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1644,11 +1619,11 @@ Tue, 22 Dec 2026 15:00:03 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</div>
+El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 180 mm, que pueden ser superados en forma puntual.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_50.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_12.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1694,11 +1669,11 @@ Tue, 22 Dec 2026 15:00:03 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 180 mm, que pueden ser superados en forma puntual.</div>
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_13.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Tormenta_Llanura_alertas_alertas_50.xml" target="_blank">
 
 Ver XML CAP
 
@@ -7784,6 +7759,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6e0016d8918372b',t:'MTc5Nzk1MTcyNQ==',u:'01a29e4623f17775aee0ffb08fd53037',ut:'Cpr4LsMRWDQPnKzrUcI5Dn-NmLsXCUjm36CFXODyfHBAczVUVrl3zOO0ZifNuRTPeNiUZTBuMZEv4T6UVTA24s9ntAfct8gQt9_qcEwF_tKu7IsuSz49fTV23hCMFcxNNEkkAijGAyVWGpAL5syhiHsallEzRMeSBKOOLUzH8zemsYYLxc3MqPrTLLQjqR_sMw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6e0016d8918372b',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6e008f76bb042b7',t:'MTc5Nzk1MjAzNA==',u:'01a29e4ad6c074e59ce80059ad66de36',ut:'CttdTHMi8reliepHFaHfM-Oo1mtTnOc9W86swlj_pzOlnasA1sXQeuH9Tu3Z3LPJdj_i2S0i2BcpLr8KljHY5xaGm69-dvjRHRTzIn45HgkoZCLyXCKFBaXbu8-0zV4dVV1cRnv3J4t9fX9TpVMkSlvQhf--rEzSMItkrHKGN7bjPuLtVrHfXyYBmGtnPJU-jQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6e008f76bb042b7',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
