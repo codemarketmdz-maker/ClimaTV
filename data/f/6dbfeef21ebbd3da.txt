@@ -144,11 +144,36 @@ TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Gral Alvear - Mercedes - Paso de los Libres - San Martin.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Saladas - San Roque.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0622_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0537_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Punilla - Rio Cuarto - Santa Maria.SAN LUIS: Junin.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0638_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -169,11 +194,11 @@ TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Saladas - San Roque.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Gral Alvear - Mercedes - Paso de los Libres - San Martin.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0537_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0622_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -224,31 +249,6 @@ Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castel
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0441_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Colon - Cordoba - Cruz del Eje - Pocho - Punilla - Rio Primero - Rio Segundo - San alberto - Santa Maria - Tercero Arriba.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0438_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -5484,6 +5484,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6dd1db52ad8ff44',t:'MTc5NzkyMTQyNg==',u:'01a29c77d0d270ffb8c0c5a37cb77394',ut:'Ch2OKN-3W7R3rxKEhdTrmLnHZ1gLY1AWw4vidOtRCdbj5kDuXW3-_iKW2SwdO3YQwyq-_Tu4gByFSw54MP84oMgQcLmQo7v206kv-0Hu01-4o3KYBgfuxUwLyb-KOc8ccsfYShYSAubIpmll3XUh3kp5TZJh1hzuxhdhX_My76KaUyjBRK-GIlo3aHa7vOj6XQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6dd1db52ad8ff44',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6dd240e3ab31509',t:'MTc5NzkyMTY4Ng==',u:'01a29c7bc4e570bfa50842f01181aedf',ut:'CuOscufRXGIv0lJKKe16T_7jK7pfh5DJsvJh4B49-DxSEQo4dII1SQima-nPwZKoG3Uu9b4F5qIh2Gwep1iW5UM7EpzYBN_nUTWdZSIO_Iv7nGjN8PU0BdJiG-LaQwBNLsjOHn-5uoi8R4LM32me4IWtCVGuGIw80GM6801EOkmQjMHxbdhVzj4z3PrzreoK9A',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6dd240e3ab31509',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
