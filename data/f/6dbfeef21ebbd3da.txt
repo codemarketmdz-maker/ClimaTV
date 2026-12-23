@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Wed, 23 Dec 2026 10:25:35 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:30:57 GMT</pubDate>
 
-<lastBuildDate>Wed, 23 Dec 2026 10:25:35 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0929_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - La Capital - Las Colonias - San Jeronimo - San Martin.ENTRE RIOS: Concepcion del Ururguay - Diamante - Gualeguaychu - Nogoya - Parana - Tala - Victoria - Villaguay.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0929_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Wed, 23 Dec 2026 10:30:57 GMT</lastBuildDate>
 
 
 <item>
@@ -52,6 +35,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Rivadavia - San Carlos - Tunuyan - Tupungato.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_1021_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_1025_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Belgrano - Iriondo - San Martin.CORDOBA: Gral San Martin - Juarez Celman - Marcos Juarez - Rio Cuarto - Tercero Arriba - Union.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_1025_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
