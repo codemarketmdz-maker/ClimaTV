@@ -16,9 +16,9 @@
     <idSismo>20261223213626</idSismo>
     <fecha>23/12</fecha>
     <hora>18:36</hora>
-    <latitud>-29.670</latitud>
-    <longitud>-68.560</longitud>
-    <prof>103</prof>
+    <latitud>-29.662</latitud>
+    <longitud>-68.564</longitud>
+    <prof>113</prof>
     <mg>2.9</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261223213626"</link>
