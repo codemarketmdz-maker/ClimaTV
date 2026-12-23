@@ -87,43 +87,18 @@ h1{
 <div class="item">
 
 <div class="titulo">
-TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
 </div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Curuzu Cuatia - Esquina - Mercedes - Monte Caseros - Sauce.ENTRE RIOS: Concordia - Federacion - Federal - La Paz - S. J. de Feliciano - San Salvador - Villaguay.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: San Carlos - San Rafael - Santa Rosa.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0613_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Bolivar - Gral Alvear - Hipolito Yrigoyen - Olavarria - Tapalque.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0743_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0738_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -187,6 +162,106 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Castelli - Chascomus - Dolores - Gral Lavalle - Lezama - Magdalena - Punta Indio - Tordillo.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0808_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Curuzu Cuatia - Esquina - Mercedes - Monte Caseros - Sauce.ENTRE RIOS: Concordia - Federacion - Federal - La Paz - S. J. de Feliciano - San Salvador - Villaguay.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0613_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Bolivar - Gral Alvear - Hipolito Yrigoyen - Olavarria - Tapalque.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0743_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - Canuelas - Chascomus - Gral Belgrano - Gral Las Heras - Gral Paz - Las Flores - Lobos - Mercedes - Navarro - Pila - Roque Perez - S. M. del Monte - Saladillo.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0719_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -212,18 +287,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
 
 <div class="fecha">
 </div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: San Carlos - San Rafael - Santa Rosa.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Ayacucho - Dolores - Gral Guido - Gral J Madariaga - Gral Lavalle - Maipu - Mar Chiquita - Partido de la Costa - Pinamar - Tordillo - Villa Gesell.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0738_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0629_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -274,81 +349,6 @@ Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Garay 
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0638_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - Canuelas - Chascomus - Gral Belgrano - Gral Las Heras - Gral Paz - Las Flores - Lobos - Mercedes - Navarro - Pila - Roque Perez - S. M. del Monte - Saladillo.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0719_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Azul - Gral Alvear - Gral Belgrano - Las Flores - Pila - Rauch - Roque Perez - Saladillo - Tapalque.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0607_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Ayacucho - Dolores - Gral Guido - Gral J Madariaga - Gral Lavalle - Maipu - Mar Chiquita - Partido de la Costa - Pinamar - Tordillo - Villa Gesell.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0629_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -6884,6 +6884,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6e5e51bdcf8c146',t:'MTc5ODAxMzQ4MA==',u:'01a2a1f46d6d71489de76128b4a14669',ut:'Cgou4MSBc9WoyGMQD69ZcOqj9ggrCshO4PmZNWMy9b_5pIztvkRD4nYCPlr3uDUcsR5CLeu9T202njsxGfBMJnnI_WosOQ8mjGHakxBYVGP1uE1igBPF5xvNlhNKOTLU4iZ_xFZ08Eujhjm40sA7KhPcm2TDxQbbpBSd_3VjJ-BGZEtmMTJRuOWX0Z6b5h1uaA',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6e5e51bdcf8c146',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6e5ec6c39fef40f',t:'MTc5ODAxMzc3OQ==',u:'01a2a1f8ffdb745699f4e96e9786aba6',ut:'CpmgmysNMXhrk8ouzONAwl7vl8iQZN-Prk9sLCKPBKHRVe_HOExtV8AO4O6UcOYPWFGldkR-Smo-B1cP666o1wwWNhmhXgIE8mIZl7QhAUQhquk7NZZVnrAW00TnGVzaoHRqFbIZLH1AfQLT-KE7bAWmNybflknn8HEhIPnI0nktQKAIMF4urDVapfz4fP8Kzg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6e5ec6c39fef40f',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
