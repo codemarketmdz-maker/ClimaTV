@@ -19,9 +19,60 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Thu, 24 Dec 2026 06:28:09 GMT</pubDate>
+<pubDate>Thu, 24 Dec 2026 06:35:00 GMT</pubDate>
 
-<lastBuildDate>Thu, 24 Dec 2026 06:28:09 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:35:00 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0539_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Jeronimo - San Justo - San Lorenzo - San Martin.ENTRE RIOS: Diamante - Parana.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0539_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0606_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Adolfo Alsina - Cnel Suarez - Daireaux - Gral Lamadrid - Guamini - Olavarria - Saavedra.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0606_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0626_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: ENTRE RIOS: Concepcion del Ururguay - Gualeguay - Gualeguaychu - Islas del Ibicuy - Tala.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0626_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -63,23 +114,6 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0606_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Adolfo Alsina - Cnel Suarez - Daireaux - Gral Lamadrid - Guamini - Olavarria - Saavedra.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0606_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0530_cap_es.xml</link>
 
 
@@ -95,31 +129,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0539_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Jeronimo - San Justo - San Lorenzo - San Martin.ENTRE RIOS: Diamante - Parana.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0539_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0448_cap_es.xml</link>
 
 
-<item>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya - Ojo de Agua.CATAMARCA: La Paz.CORDOBA: Rio Seco - Sobremonte - Tulumba.</description>
 
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0452_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Aguirre - Belgrano - Mitre - Rivadavia - Salavina.SANTA FE: 9 de Julio - Castellanos - San Cristobal.CORDOBA: San Justo.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0452_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0448_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -148,29 +165,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0429_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0452_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral San Martin - Rio Segundo - San Justo - Tercero Arriba - Union.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Aguirre - Belgrano - Mitre - Rivadavia - Salavina.SANTA FE: 9 de Julio - Castellanos - San Cristobal.CORDOBA: San Justo.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0429_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0448_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya - Ojo de Agua.CATAMARCA: La Paz.CORDOBA: Rio Seco - Sobremonte - Tulumba.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0448_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0452_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
