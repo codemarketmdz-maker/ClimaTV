@@ -87,6 +87,31 @@ h1{
 <div class="item">
 
 <div class="titulo">
+TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Jeronimo - San Martin.ENTRE RIOS: Diamante - Parana.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0907_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</div>
 
 <div class="fecha">
@@ -112,18 +137,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
 </div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Rio Primero - Rio Segundo - San Justo - Totoral.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Curuzu Cuatia - Mercedes - Monte Caseros - Paso de los Libres - Sauce.ENTRE RIOS: Federacion - S. J. de Feliciano.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0740_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0902_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -137,18 +162,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</div>
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
 </div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Curuzu Cuatia - Mercedes - Monte Caseros - Paso de los Libres - Sauce.ENTRE RIOS: Federacion - S. J. de Feliciano.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Rio Primero - Rio Segundo - San Justo - Totoral.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0902_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0740_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4573,31 +4598,6 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_60.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Fri, 25 Dec 2026 09:00:03 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_63.xml" target="_blank">
 
 Ver XML CAP
@@ -4673,7 +4673,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_59.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_60.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4723,7 +4723,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_55.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_57.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4773,7 +4773,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_57.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_55.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4799,6 +4799,31 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_58.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Fri, 25 Dec 2026 09:00:03 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_59.xml" target="_blank">
 
 Ver XML CAP
 
@@ -8709,6 +8734,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6f6b7a3fe60673f',t:'MTc5ODE4OTg3NQ==',u:'01a2ac78028d712bbd64f200cd865ba5',ut:'CtMUT7X98wVWV2GfDkSHmR-VT6dLGbE4zurCGv4ezuHeR-JpOLYcGaeJsUe_LjB6U8YSob2_RalU5f7bLiQO6rts6iG_clFLjPGhhnGJTWekAyCXOoKEzvW0zHfBnD2_61AjycMPqcD_eqFsq7wmzUGQD7FXZi902rJWm9QtALqOO-yiUyNO-CjFOUfDW9T_hg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6f6b7a3fe60673f',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6f6b87189e31f93',t:'MTc5ODE4OTkwOA==',u:'01a2ac78860274eabbf81f26fced156f',ut:'CrHC8ssFy71j9meM1fcnl-EyRCQnTJJDldPZ5msm45phCM-bADGB3h6NABLVYljXpXRwrkjYsWnzUqlwSPurNuGtaflD7YfKQPJInBiaULFCv6MyDZm4crZteMOvYQX7AvAbJj6QJpBS-0GwbiuuZrCCHBoxwPj7bceh5iD58O4BgsLBC8KzULlML2q-WQClPQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6f6b87189e31f93',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
