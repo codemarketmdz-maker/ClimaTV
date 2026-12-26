@@ -190,7 +190,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -198,7 +198,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_20.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_20.xml" target="_blank">
 
 Ver XML CAP
 
@@ -215,7 +215,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -223,7 +223,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_21.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_21.xml" target="_blank">
 
 Ver XML CAP
 
@@ -240,7 +240,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -248,7 +248,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_19.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_19.xml" target="_blank">
 
 Ver XML CAP
 
@@ -265,7 +265,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -273,7 +273,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_18.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_18.xml" target="_blank">
 
 Ver XML CAP
 
@@ -290,7 +290,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -298,7 +298,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_22.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_22.xml" target="_blank">
 
 Ver XML CAP
 
@@ -315,7 +315,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -323,7 +323,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_17.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_17.xml" target="_blank">
 
 Ver XML CAP
 
@@ -340,7 +340,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -348,7 +348,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_25.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_25.xml" target="_blank">
 
 Ver XML CAP
 
@@ -365,7 +365,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -373,7 +373,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_27.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_27.xml" target="_blank">
 
 Ver XML CAP
 
@@ -390,7 +390,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -398,7 +398,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -415,7 +415,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -423,7 +423,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_26.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_26.xml" target="_blank">
 
 Ver XML CAP
 
@@ -440,7 +440,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -448,7 +448,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_16.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_16.xml" target="_blank">
 
 Ver XML CAP
 
@@ -465,7 +465,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -473,7 +473,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_24.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_24.xml" target="_blank">
 
 Ver XML CAP
 
@@ -490,7 +490,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -498,7 +498,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_23.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_23.xml" target="_blank">
 
 Ver XML CAP
 
@@ -515,7 +515,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -523,7 +523,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_13.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_13.xml" target="_blank">
 
 Ver XML CAP
 
@@ -540,7 +540,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -548,7 +548,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_7.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_7.xml" target="_blank">
 
 Ver XML CAP
 
@@ -565,7 +565,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -573,7 +573,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_8.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_8.xml" target="_blank">
 
 Ver XML CAP
 
@@ -590,7 +590,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -598,7 +598,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_6.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_6.xml" target="_blank">
 
 Ver XML CAP
 
@@ -615,7 +615,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -623,7 +623,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_5.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_5.xml" target="_blank">
 
 Ver XML CAP
 
@@ -640,7 +640,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -648,7 +648,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_4.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_4.xml" target="_blank">
 
 Ver XML CAP
 
@@ -665,7 +665,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -673,7 +673,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -690,7 +690,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -698,7 +698,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_10.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_10.xml" target="_blank">
 
 Ver XML CAP
 
@@ -715,7 +715,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -723,7 +723,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_14.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_14.xml" target="_blank">
 
 Ver XML CAP
 
@@ -740,7 +740,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -748,7 +748,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_2.xml" target="_blank">
 
 Ver XML CAP
 
@@ -765,7 +765,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -773,7 +773,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_12.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_12.xml" target="_blank">
 
 Ver XML CAP
 
@@ -790,7 +790,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -798,7 +798,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_11.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_11.xml" target="_blank">
 
 Ver XML CAP
 
@@ -815,7 +815,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -823,7 +823,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_15.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_15.xml" target="_blank">
 
 Ver XML CAP
 
@@ -840,7 +840,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -848,7 +848,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_5.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_5.xml" target="_blank">
 
 Ver XML CAP
 
@@ -865,7 +865,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -873,7 +873,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_20.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_20.xml" target="_blank">
 
 Ver XML CAP
 
@@ -890,7 +890,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -898,7 +898,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_21.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_21.xml" target="_blank">
 
 Ver XML CAP
 
@@ -915,7 +915,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -923,7 +923,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_19.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_19.xml" target="_blank">
 
 Ver XML CAP
 
@@ -940,7 +940,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -948,7 +948,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_18.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_18.xml" target="_blank">
 
 Ver XML CAP
 
@@ -965,7 +965,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -973,7 +973,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_17.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_17.xml" target="_blank">
 
 Ver XML CAP
 
@@ -990,7 +990,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -998,7 +998,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_22.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_22.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1015,7 +1015,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1023,7 +1023,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_23.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_23.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1040,7 +1040,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1048,7 +1048,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_27.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_27.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1065,7 +1065,7 @@ Ver XML CAP
 Lluvias</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1073,7 +1073,7 @@ El área será afectada por lluvias persistentes y de variada intensidad, con re
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133150_Lluvia_Patagonia_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133150_Lluvia_Patagonia_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1090,7 +1090,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1098,7 +1098,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_26.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_26.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1115,7 +1115,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1123,7 +1123,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_25.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_25.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1140,7 +1140,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1148,7 +1148,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_24.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_24.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1165,7 +1165,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1173,7 +1173,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_16.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_16.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1190,7 +1190,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1198,7 +1198,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_15.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_15.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1215,7 +1215,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1223,7 +1223,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_7.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_7.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1240,7 +1240,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1248,7 +1248,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_8.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_8.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1265,7 +1265,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1273,7 +1273,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_6.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_6.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1290,7 +1290,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1298,7 +1298,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_3.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1315,7 +1315,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1323,7 +1323,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_4.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_4.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1340,7 +1340,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1348,7 +1348,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_9.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_9.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1365,7 +1365,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1373,7 +1373,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_10.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_10.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1390,7 +1390,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1398,7 +1398,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_14.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_14.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1415,7 +1415,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1423,7 +1423,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_13.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_13.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1440,7 +1440,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1448,7 +1448,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_12.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_12.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1465,7 +1465,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1473,7 +1473,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_11.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_11.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1490,7 +1490,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1498,7 +1498,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_3.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Patagonia_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1515,7 +1515,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1523,7 +1523,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_9.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_9.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1540,7 +1540,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1548,7 +1548,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_20.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_20.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1565,7 +1565,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1573,7 +1573,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_21.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_21.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1590,7 +1590,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1598,7 +1598,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_19.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_19.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1615,7 +1615,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1623,7 +1623,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_18.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_18.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1640,7 +1640,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1648,7 +1648,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_16.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_16.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1665,7 +1665,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1673,7 +1673,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_17.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_17.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1690,7 +1690,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1698,7 +1698,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_22.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_22.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1715,7 +1715,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1723,7 +1723,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_2.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1740,7 +1740,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1748,7 +1748,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_27.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_27.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1765,7 +1765,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1773,7 +1773,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_28.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_28.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1790,7 +1790,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1798,7 +1798,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_26.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_26.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1815,7 +1815,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1823,7 +1823,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_25.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_25.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1840,7 +1840,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1848,7 +1848,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_24.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_24.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1865,7 +1865,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1873,7 +1873,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_15.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_15.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1890,7 +1890,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1898,7 +1898,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_14.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_14.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1915,7 +1915,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1923,7 +1923,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_5.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_5.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1940,7 +1940,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1948,7 +1948,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_6.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_6.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1965,7 +1965,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1973,7 +1973,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_4.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_4.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1990,7 +1990,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -1998,7 +1998,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_3.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2015,7 +2015,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2023,7 +2023,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_2.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2040,7 +2040,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2048,7 +2048,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_7.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_7.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2065,7 +2065,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2073,7 +2073,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_8.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_8.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2090,7 +2090,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2098,7 +2098,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_12.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_12.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2115,7 +2115,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2123,7 +2123,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_13.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_13.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2140,7 +2140,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2148,7 +2148,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_11.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_11.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2165,7 +2165,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2173,7 +2173,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_10.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_10.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2190,7 +2190,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2198,7 +2198,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_9.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_9.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2215,7 +2215,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2223,7 +2223,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_29.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_29.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2240,7 +2240,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2248,7 +2248,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_23.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_23.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2265,7 +2265,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2273,7 +2273,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_16.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_16.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2290,7 +2290,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2298,7 +2298,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_17.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_17.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2315,7 +2315,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2323,7 +2323,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_15.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_15.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2340,7 +2340,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2348,7 +2348,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_14.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_14.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2365,7 +2365,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2373,7 +2373,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_13.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_13.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2390,7 +2390,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2398,7 +2398,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_30.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_30.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2415,7 +2415,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2423,7 +2423,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_19.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_19.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2440,7 +2440,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2448,7 +2448,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_23.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_23.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2465,7 +2465,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2473,7 +2473,7 @@ El área será afectada por tormentas fuertes a severas. Estas podrían estar ac
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Llanura_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2490,7 +2490,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2498,7 +2498,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_22.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_22.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2515,7 +2515,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2523,7 +2523,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_21.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_21.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2540,7 +2540,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2548,7 +2548,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_20.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_20.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2565,7 +2565,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2573,7 +2573,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_12.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_12.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2590,7 +2590,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2598,7 +2598,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_18.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_18.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2615,7 +2615,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2623,7 +2623,7 @@ El área será afectada por tormentas, algunas fuertes o severas. Las mismas est
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2640,7 +2640,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2648,7 +2648,7 @@ El área será afectada por tormentas, algunas fuertes o severas. Las mismas est
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_3.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2665,7 +2665,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2673,7 +2673,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_32.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_32.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2690,7 +2690,7 @@ Ver XML CAP
 Viento</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2698,7 +2698,7 @@ El área será afectada por vientos del sector oeste con velocidades entre 40 y 
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_31.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133148_Viento_Patagonia_alertas_alertas_31.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2715,7 +2715,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2723,7 +2723,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_11.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_11.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2740,7 +2740,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2748,7 +2748,7 @@ El área será afectada por tormentas fuertes, algunas localmente severas. Las m
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_4.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_4.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2765,7 +2765,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2773,7 +2773,7 @@ El área será afectada por tormentas, algunas fuertes o severas. Las mismas est
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_2.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2790,7 +2790,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2798,7 +2798,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_9.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_9.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2815,7 +2815,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2823,7 +2823,7 @@ El área será afectada por tormentas fuertes, algunas localmente severas. Las m
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_5.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_5.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2840,7 +2840,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2848,7 +2848,7 @@ El área será afectada por tormentas fuertes, algunas localmente severas. Las m
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_8.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_8.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2865,7 +2865,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2873,7 +2873,7 @@ El área será afectada por tormentas aisladas de variada intensidad, algunas lo
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_10.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_10.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2890,7 +2890,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2898,7 +2898,7 @@ El área será afectada por tormentas fuertes, algunas localmente severas. Las m
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_7.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_7.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2915,7 +2915,7 @@ Ver XML CAP
 Tormentas</div>
 
 <div class="fecha">
-Sat, 26 Dec 2026 19:00:06 GMT</div>
+Sat, 26 Dec 2026 20:00:07 GMT</div>
 
 
 <div class="descripcion">
@@ -2923,7 +2923,7 @@ El área será afectada por tormentas fuertes, algunas localmente severas. Las m
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_6.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133149_Tormenta_Cordillera_alertas_alertas_6.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3284,6 +3284,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a702af0708d5144b',t:'MTc5ODMxNTM1Mg==',u:'01a2b3f2a0767235b3f975728701b1ea',ut:'CmS4yuGSIByDWlW0Cn0mYMeekfEFBomlD21Zf3mH0rUEulyQelsJbGGdFWzY1QOIVSijc_E5BfDyIA2KrFU2R0cYuw8vzyljgNFvRZ6FWZfiKw0vukoWxP3NRnRUJDii3KItqMR4vi1iUDiMSOdx4V0-X5sj6YxpjHA7Vf1_T_BAHOTUm7ez-2uFBG5pFED2TA',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a702af0708d5144b',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a702b5c90b1a7816',t:'MTc5ODMxNTYyOA==',u:'01a2b3f6dc9573b59d8469ae67298958',ut:'ClqlJZIBw6BKAm_2zvjrSdSulQVcwFnl5Kwit6i5IV-l5oylzPYIeHsIrpWN32-vtzp5cM3prftcMR4mvBZOlZ_8fxz2-3c8VEcWxjc3wCeebdSX9k2vVWnvBVvk5v0Ele1zrNV_PGpscMns_cFU57AxDMA0AD12f-olgSrtMcv0ckt30F3UIWFr2gaKwCrBAQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a702b5c90b1a7816',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
