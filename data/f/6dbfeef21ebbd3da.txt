@@ -19,22 +19,22 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sat, 26 Dec 2026 12:04:15 GMT</pubDate>
+<pubDate>Sat, 26 Dec 2026 12:06:52 GMT</pubDate>
 
-<lastBuildDate>Sat, 26 Dec 2026 12:04:15 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:06:52 GMT</lastBuildDate>
 
 
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1157_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1144_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: JUJUY: Dr Manuel Belgrano - El Carmen - Ledesma - Palpala - San Antonio - San Pedro - Santa Barbara.SALTA: Anta - Cerrillos - Chicoana - Gral Guemes - La Caldera - La Vinia - Metan - Rosario de Lerma - Salta.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Mercedes - Paso de los Libres - San Martin.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1157_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1144_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -61,14 +61,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1144_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1157_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Mercedes - Paso de los Libres - San Martin.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: JUJUY: Dr Manuel Belgrano - El Carmen - Ledesma - Palpala - San Antonio - San Pedro - Santa Barbara.SALTA: Anta - Cerrillos - Chicoana - Gral Guemes - La Caldera - La Vinia - Metan - Rosario de Lerma - Salta.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1144_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1157_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -86,23 +86,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Anta - Gral Guemes - Guachipas - La Candelaria - La Vinia - Metan - R. de la Frontera.SANTIAGO DEL ESTERO: Copo - Pellegrini.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1053_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1003_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Banda - Figueroa - Jimenez - Juan F. Ibarra - Moreno - Pellegrini - Rio Hondo - Robles.TUCUMAN: Burruyacu - Chicligasta - Cruz Alta - Famailla - Graneros - J. B. Alberdi - Leales - Lules - Monteros - Rio Chico - S. M. de Tucuman - Simoca - Tafi Viejo - Yerba Buena.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1003_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -199,12 +182,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_8.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_7.xml</link>
 
 
 <description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_8.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_7.xml</guid>
 
 <pubDate>Sat, 26 Dec 2026 12:00:05 GMT</pubDate>
 
@@ -231,14 +214,14 @@
 <item>
 
 
-<title>Tormentas</title>
+<title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_31.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_8.xml</link>
 
 
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 60 mm, que pueden ser superados en forma puntual.</description>
+<description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_31.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_8.xml</guid>
 
 <pubDate>Sat, 26 Dec 2026 12:00:05 GMT</pubDate>
 
@@ -248,14 +231,14 @@
 <item>
 
 
-<title>Viento</title>
+<title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_7.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_31.xml</link>
 
 
-<description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_7.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_31.xml</guid>
 
 <pubDate>Sat, 26 Dec 2026 12:00:05 GMT</pubDate>
 
@@ -301,12 +284,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_27.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_28.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_27.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_28.xml</guid>
 
 <pubDate>Sat, 26 Dec 2026 12:00:05 GMT</pubDate>
 
@@ -435,14 +418,14 @@
 <item>
 
 
-<title>Tormentas</title>
+<title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_28.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_10.xml</link>
 
 
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 60 mm, que pueden ser superados en forma puntual.</description>
+<description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_28.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_10.xml</guid>
 
 <pubDate>Sat, 26 Dec 2026 12:00:05 GMT</pubDate>
 
@@ -452,14 +435,14 @@
 <item>
 
 
-<title>Viento</title>
+<title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_10.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_27.xml</link>
 
 
-<description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_10.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090057_Tormenta_Patagonia_alertas_alertas_27.xml</guid>
 
 <pubDate>Sat, 26 Dec 2026 12:00:05 GMT</pubDate>
 
