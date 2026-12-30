@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Wed, 30 Dec 2026 19:15:44 GMT</pubDate>
+<pubDate>Wed, 30 Dec 2026 19:20:53 GMT</pubDate>
 
-<lastBuildDate>Wed, 30 Dec 2026 19:15:44 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 19:20:53 GMT</lastBuildDate>
 
 
 <item>
@@ -35,40 +35,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Gral Jose de S. Martin.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1836_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1848_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Gral Jose de S. Martin.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1848_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1812_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: MISIONES: El Dorado - Gral Manuel Belgrano - Guarani - Iguazu - Montecarlo - San Pedro.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1812_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -95,14 +61,31 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1759_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1914_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: JUJUY: Dr Manuel Belgrano - El Carmen - Ledesma - Palpala - San Antonio - San Pedro - Santa Barbara - Tilcara - Tumbaya - Valle Grande.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Gral Jose de S. Martin - Rivadavia.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1759_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1914_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1848_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Gral Jose de S. Martin.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1848_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -120,6 +103,40 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Laishi - Patino - Pirane.CHACO: Gral Guemes - Ldor Gral S. Martin.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1753_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1759_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: JUJUY: Dr Manuel Belgrano - El Carmen - Ledesma - Palpala - San Antonio - San Pedro - Santa Barbara - Tilcara - Tumbaya - Valle Grande.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1759_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1812_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: MISIONES: El Dorado - Gral Manuel Belgrano - Guarani - Iguazu - Montecarlo - San Pedro.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1812_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -182,12 +199,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Patagonia_alertas_alertas_4.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Patagonia_alertas_alertas_3.xml</link>
 
 
 <description>El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden superar localmente los 90 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Patagonia_alertas_alertas_4.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Patagonia_alertas_alertas_3.xml</guid>
 
 <pubDate>Wed, 30 Dec 2026 19:03:36 GMT</pubDate>
 
@@ -216,12 +233,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Patagonia_alertas_alertas_3.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Patagonia_alertas_alertas_4.xml</link>
 
 
 <description>El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden superar localmente los 90 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Patagonia_alertas_alertas_3.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Patagonia_alertas_alertas_4.xml</guid>
 
 <pubDate>Wed, 30 Dec 2026 19:03:36 GMT</pubDate>
 
@@ -369,12 +386,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Cordillera_alertas_alertas_9.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Cordillera_alertas_alertas_8.xml</link>
 
 
 <description>El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Cordillera_alertas_alertas_9.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Cordillera_alertas_alertas_8.xml</guid>
 
 <pubDate>Wed, 30 Dec 2026 19:03:36 GMT</pubDate>
 
@@ -556,12 +573,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184929_Viento_Llanura_alertas_alertas_7.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Cordillera_alertas_alertas_9.xml</link>
 
 
-<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</description>
+<description>El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184929_Viento_Llanura_alertas_alertas_7.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Cordillera_alertas_alertas_9.xml</guid>
 
 <pubDate>Wed, 30 Dec 2026 19:03:36 GMT</pubDate>
 
@@ -573,12 +590,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Cordillera_alertas_alertas_8.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184929_Viento_Llanura_alertas_alertas_7.xml</link>
 
 
-<description>El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</description>
+<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184928_Viento_Cordillera_alertas_alertas_8.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230184929_Viento_Llanura_alertas_alertas_7.xml</guid>
 
 <pubDate>Wed, 30 Dec 2026 19:03:36 GMT</pubDate>
 
