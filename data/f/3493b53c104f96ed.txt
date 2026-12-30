@@ -28,13 +28,13 @@
     <idSismo>20261230052536</idSismo>
     <fecha>30/12</fecha>
     <hora>02:25</hora>
-    <latitud>-31.348</latitud>
+    <latitud>-31.349</latitud>
     <longitud>-68.666</longitud>
     <prof>104</prof>
-    <mg>2.9</mg>
+    <mg>2.6</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261230052536"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261230014200</idSismo>
